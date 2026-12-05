@@ -12,6 +12,6 @@ class Settings(BaseSettings):
     azure_openai_api_version: str
 
     huggingface_token: str
-    langsearch_token: str
+    web_search_key: str
 
 settings = Settings()
