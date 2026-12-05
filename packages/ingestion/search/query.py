@@ -1,7 +1,6 @@
 import json
 
 from lancedb.rerankers import RRFReranker
-
 from packages.clients.huggingface.embeddings import embed
 from packages.ingestion.search.index import get_db
 
