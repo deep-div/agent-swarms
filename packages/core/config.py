@@ -11,10 +11,7 @@ class Settings(BaseSettings):
     azure_openai_api_key: str
     azure_openai_api_version: str
 
-    azure_embedding_name: str
-    azure_embeddings_endpoint: str
-    azure_embeddings_key: str
-    azure_embeddings_api_version: str
+    huggingface_token: str
 
 
 settings = Settings()
