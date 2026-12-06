@@ -13,5 +13,6 @@ class Settings(BaseSettings):
 
     huggingface_token: str
     web_search_key: str
-
+    weather_key: str
+    
 settings = Settings()
