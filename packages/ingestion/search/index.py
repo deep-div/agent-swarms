@@ -33,6 +33,9 @@ TEXT_FIELDS = {
         "title", "type", "status", "createdAt", "author", "period",
         "department", "summary", "metrics", "sections", "tags", "dataSource",
     ],
+    "restaurants": [
+        "name", "description", "url", "cuisines", "isPureVeg", "dishes", "address",
+    ],
 }
 
 ID_FIELDS = {
