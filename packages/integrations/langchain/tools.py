@@ -59,7 +59,7 @@ def _grouped_search(queries: list[str], dataset: str, max_queries: int, limit: i
 ))
 def web_search(query: str, limit: int = 10) -> list[dict]:
     return search_web(query, limit)
-
+ 
 
 @tool(description=(
     "Current conditions plus forecast for one or more locations via "
