@@ -2,6 +2,7 @@
   {
     "id": "f5743696-32e3-509c-b762-1b2f1ca618b5",
     "title": "Product Health Review - January 2025 #001",
+    "url": "https://example.com/reports/product-health-review-january-2025-001-f5743696",
     "type": "product",
     "status": "published",
     "createdAt": "2025-01-31T11:14:00+05:30",
@@ -64,6 +65,7 @@
   {
     "id": "14e56d4a-5a6b-50d8-862c-001307b139cc",
     "title": "Monthly Financial Report - March 2025 #002",
+    "url": "https://example.com/reports/monthly-financial-report-march-2025-002-14e56d4a",
     "type": "finance",
     "status": "published",
     "createdAt": "2025-03-03T09:24:00+05:30",
@@ -126,6 +128,7 @@
   {
     "id": "e4d0b1b8-4cf3-5c2f-8139-37cd1e6a94f7",
     "title": "Regional Sales Performance - April 2025 #003",
+    "url": "https://example.com/reports/regional-sales-performance-april-2025-003-e4d0b1b8",
     "type": "sales",
     "status": "archived",
     "createdAt": "2025-04-05T18:53:00+05:30",
@@ -194,6 +197,7 @@
   {
     "id": "4df2466e-36a3-5cda-85dc-f8773a59393d",
     "title": "Campaign Performance Report - May 2025 #004",
+    "url": "https://example.com/reports/campaign-performance-report-may-2025-004-4df2466e",
     "type": "marketing",
     "status": "published",
     "createdAt": "2025-05-02T11:58:00+05:30",
@@ -268,6 +272,7 @@
   {
     "id": "a1e3a44e-0e28-5e9d-8511-f98d6ed649f5",
     "title": "Quarterly Revenue Review - July 2025 #005",
+    "url": "https://example.com/reports/quarterly-revenue-review-july-2025-005-a1e3a44e",
     "type": "sales",
     "status": "archived",
     "createdAt": "2025-08-03T15:33:00+05:30",
@@ -336,6 +341,7 @@
   {
     "id": "a86e89d9-fff8-5424-883c-0285a208f0e9",
     "title": "Employee Engagement Review - June 2025 #006",
+    "url": "https://example.com/reports/employee-engagement-review-june-2025-006-a86e89d9",
     "type": "hr",
     "status": "published",
     "createdAt": "2025-07-04T08:07:00+05:30",
@@ -404,6 +410,7 @@
   {
     "id": "a0fc9666-585e-50f1-b883-4111c8146c61",
     "title": "Product Health Review - September 2025 #007",
+    "url": "https://example.com/reports/product-health-review-september-2025-007-a0fc9666",
     "type": "product",
     "status": "published",
     "createdAt": "2025-10-02T15:07:00+05:30",
@@ -466,6 +473,7 @@
   {
     "id": "eda66e14-9754-5166-a905-87d78d2ec11d",
     "title": "Workforce Analytics Summary - October 2025 #008",
+    "url": "https://example.com/reports/workforce-analytics-summary-october-2025-008-eda66e14",
     "type": "hr",
     "status": "published",
     "createdAt": "2025-10-29T15:51:00+05:30",
@@ -534,6 +542,7 @@
   {
     "id": "7b682987-3ead-502f-b5f1-ffbde88b5e0e",
     "title": "Channel Performance Review - September 2025 #009",
+    "url": "https://example.com/reports/channel-performance-review-september-2025-009-7b682987",
     "type": "marketing",
     "status": "published",
     "createdAt": "2025-09-28T15:51:00+05:30",
@@ -608,6 +617,7 @@
   {
     "id": "762594a9-adff-5d0f-8f39-0548bf964124",
     "title": "Recruitment Performance Report - October 2025 #010",
+    "url": "https://example.com/reports/recruitment-performance-report-october-2025-010-762594a9",
     "type": "hr",
     "status": "published",
     "createdAt": "2025-10-29T08:37:00+05:30",
@@ -676,6 +686,7 @@
   {
     "id": "5fb07fe8-b66c-5b97-96d6-311005b861bd",
     "title": "Quarterly Budget Review - January 2026 #011",
+    "url": "https://example.com/reports/quarterly-budget-review-january-2026-011-5fb07fe8",
     "type": "finance",
     "status": "published",
     "createdAt": "2026-01-28T09:00:00+05:30",
@@ -744,6 +755,7 @@
   {
     "id": "07f8db30-c481-5617-9fd3-681da0efe163",
     "title": "Campaign Performance Report - December 2025 #012",
+    "url": "https://example.com/reports/campaign-performance-report-december-2025-012-07f8db30",
     "type": "marketing",
     "status": "published",
     "createdAt": "2025-12-29T11:43:00+05:30",
@@ -818,6 +830,7 @@
   {
     "id": "5496771e-a51a-5e35-80f0-d51f55e6f733",
     "title": "Lead Generation Summary - January 2026 #013",
+    "url": "https://example.com/reports/lead-generation-summary-january-2026-013-5496771e",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2026-01-26T11:43:00+05:30",
@@ -880,6 +893,7 @@
   {
     "id": "2d5a98aa-8697-5a52-8e6d-a48f522cfe7d",
     "title": "Quarterly Revenue Review - February 2026 #014",
+    "url": "https://example.com/reports/quarterly-revenue-review-february-2026-014-2d5a98aa",
     "type": "sales",
     "status": "published",
     "createdAt": "2026-02-26T11:12:00+05:30",
@@ -948,6 +962,7 @@
   {
     "id": "a07833c7-b414-5f44-b625-9ea89fcc6ced",
     "title": "Process Efficiency Review - March 2026 #015",
+    "url": "https://example.com/reports/process-efficiency-review-march-2026-015-a07833c7",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2026-03-31T17:32:00+05:30",
@@ -1010,6 +1025,7 @@
   {
     "id": "0b98a264-d2a6-5d25-9e8f-63637755bfbc",
     "title": "Channel Performance Review - April 2026 #016",
+    "url": "https://example.com/reports/channel-performance-review-april-2026-016-0b98a264",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2026-04-30T12:35:00+05:30",
@@ -1072,6 +1088,7 @@
   {
     "id": "9729e94d-a800-5a84-8b17-39ce1881e7f3",
     "title": "User Activity Report - July 2026 #017",
+    "url": "https://example.com/reports/user-activity-report-july-2026-017-9729e94d",
     "type": "product",
     "status": "draft",
     "createdAt": "2026-07-26T18:05:00+05:30",
@@ -1140,6 +1157,7 @@
   {
     "id": "3af1a9ff-6db7-5a02-8996-52a560d88787",
     "title": "User Activity Report - June 2026 #018",
+    "url": "https://example.com/reports/user-activity-report-june-2026-018-3af1a9ff",
     "type": "product",
     "status": "published",
     "createdAt": "2026-06-26T11:11:00+05:30",
@@ -1214,6 +1232,7 @@
   {
     "id": "0c7c09a8-ebec-5b3a-8013-55ebaf7c0681",
     "title": "User Activity Report - July 2026 #019",
+    "url": "https://example.com/reports/user-activity-report-july-2026-019-0c7c09a8",
     "type": "product",
     "status": "draft",
     "createdAt": "2026-07-29T09:45:00+05:30",
@@ -1282,6 +1301,7 @@
   {
     "id": "214560a3-df5c-5d13-909d-8e364a828512",
     "title": "Monthly Marketing Report - October 2026 #020",
+    "url": "https://example.com/reports/monthly-marketing-report-october-2026-020-214560a3",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2026-10-26T16:47:00+05:30",
@@ -1356,6 +1376,7 @@
   {
     "id": "f53f9525-4509-5087-844f-e324440e5ea4",
     "title": "Campaign Performance Report - November 2026 #021",
+    "url": "https://example.com/reports/campaign-performance-report-november-2026-021-f53f9525",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2026-11-24T13:48:00+05:30",
@@ -1424,6 +1445,7 @@
   {
     "id": "c73cda86-02ac-5c7a-85bc-23201ec0cdd6",
     "title": "Product Usage Report - October 2026 #022",
+    "url": "https://example.com/reports/product-usage-report-october-2026-022-c73cda86",
     "type": "product",
     "status": "published",
     "createdAt": "2026-10-26T12:49:00+05:30",
@@ -1492,6 +1514,7 @@
   {
     "id": "699b9878-58c2-5976-9b07-9817512f40b0",
     "title": "Product Health Review - November 2026 #023",
+    "url": "https://example.com/reports/product-health-review-november-2026-023-699b9878",
     "type": "product",
     "status": "draft",
     "createdAt": "2026-11-23T15:06:00+05:30",
@@ -1560,6 +1583,7 @@
   {
     "id": "681d42ee-6835-52f7-852b-ac7eeec26707",
     "title": "User Activity Report - November 2026 #024",
+    "url": "https://example.com/reports/user-activity-report-november-2026-024-681d42ee",
     "type": "product",
     "status": "archived",
     "createdAt": "2026-12-01T15:54:00+05:30",
@@ -1628,6 +1652,7 @@
   {
     "id": "563831c6-fe1d-5d89-9675-971a732c7305",
     "title": "Lead Generation Summary - January 2027 #025",
+    "url": "https://example.com/reports/lead-generation-summary-january-2027-025-563831c6",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2027-01-20T12:42:00+05:30",
@@ -1702,6 +1727,7 @@
   {
     "id": "b6cfa22e-2d31-575a-9f7c-799d2f010c11",
     "title": "Monthly Financial Report - February 2027 #026",
+    "url": "https://example.com/reports/monthly-financial-report-february-2027-026-b6cfa22e",
     "type": "finance",
     "status": "published",
     "createdAt": "2027-02-20T08:45:00+05:30",
@@ -1776,6 +1802,7 @@
   {
     "id": "72daf4d5-364e-59ae-9872-ddc504763cf1",
     "title": "Product Usage Report - March 2027 #027",
+    "url": "https://example.com/reports/product-usage-report-march-2027-027-72daf4d5",
     "type": "product",
     "status": "under_review",
     "createdAt": "2027-03-21T17:19:00+05:30",
@@ -1838,6 +1865,7 @@
   {
     "id": "f4faaabf-fa9a-5dd4-90a9-0f8caaa4cc76",
     "title": "Feature Adoption Summary - April 2027 #028",
+    "url": "https://example.com/reports/feature-adoption-summary-april-2027-028-f4faaabf",
     "type": "product",
     "status": "draft",
     "createdAt": "2027-04-20T10:35:00+05:30",
@@ -1900,6 +1928,7 @@
   {
     "id": "18b8003d-53a7-5716-9d41-0afb22e430b8",
     "title": "Quarterly Budget Review - May 2027 #029",
+    "url": "https://example.com/reports/quarterly-budget-review-may-2027-029-18b8003d",
     "type": "finance",
     "status": "archived",
     "createdAt": "2027-05-20T12:38:00+05:30",
@@ -1974,6 +2003,7 @@
   {
     "id": "c3901d02-a405-517f-88fc-f2638d4a9cb5",
     "title": "Cash Flow Summary - June 2027 #030",
+    "url": "https://example.com/reports/cash-flow-summary-june-2027-030-c3901d02",
     "type": "finance",
     "status": "published",
     "createdAt": "2027-06-20T10:37:00+05:30",
@@ -2042,6 +2072,7 @@
   {
     "id": "b4bf319b-113a-5bc8-b6f0-78cf12730b7c",
     "title": "Product Sales Summary - July 2027 #031",
+    "url": "https://example.com/reports/product-sales-summary-july-2027-031-b4bf319b",
     "type": "sales",
     "status": "published",
     "createdAt": "2027-07-18T11:33:00+05:30",
@@ -2110,6 +2141,7 @@
   {
     "id": "46e321ea-efa5-5cef-b78e-344c6a529756",
     "title": "Product Health Review - August 2027 #032",
+    "url": "https://example.com/reports/product-health-review-august-2027-032-46e321ea",
     "type": "product",
     "status": "archived",
     "createdAt": "2027-08-19T16:45:00+05:30",
@@ -2178,6 +2210,7 @@
   {
     "id": "9bb0ab57-ff67-5b3a-83db-f08a9f4cb6f7",
     "title": "Recruitment Performance Report - September 2027 #033",
+    "url": "https://example.com/reports/recruitment-performance-report-september-2027-033-9bb0ab57",
     "type": "hr",
     "status": "published",
     "createdAt": "2027-09-18T16:48:00+05:30",
@@ -2252,6 +2285,7 @@
   {
     "id": "f1fb562f-c3f2-588b-94f0-292d4573a862",
     "title": "Regional Sales Performance - October 2027 #034",
+    "url": "https://example.com/reports/regional-sales-performance-october-2027-034-f1fb562f",
     "type": "sales",
     "status": "archived",
     "createdAt": "2027-10-17T09:30:00+05:30",
@@ -2320,6 +2354,7 @@
   {
     "id": "eff9f897-9682-5b6f-b578-c086952c5812",
     "title": "User Activity Report - November 2027 #035",
+    "url": "https://example.com/reports/user-activity-report-november-2027-035-eff9f897",
     "type": "product",
     "status": "under_review",
     "createdAt": "2027-11-16T12:57:00+05:30",
@@ -2382,6 +2417,7 @@
   {
     "id": "e5972aa7-adae-5150-8169-0e97f84f2249",
     "title": "Quarterly Budget Review - December 2027 #036",
+    "url": "https://example.com/reports/quarterly-budget-review-december-2027-036-e5972aa7",
     "type": "finance",
     "status": "draft",
     "createdAt": "2027-12-18T12:42:00+05:30",
@@ -2444,6 +2480,7 @@
   {
     "id": "2dbc9d6f-079f-5b44-aefe-46279f0818c4",
     "title": "Employee Engagement Review - January 2028 #037",
+    "url": "https://example.com/reports/employee-engagement-review-january-2028-037-2dbc9d6f",
     "type": "hr",
     "status": "published",
     "createdAt": "2028-01-16T08:53:00+05:30",
@@ -2518,6 +2555,7 @@
   {
     "id": "2075ab13-efa3-5c38-a705-0f36eb40e03c",
     "title": "Lead Generation Summary - February 2028 #038",
+    "url": "https://example.com/reports/lead-generation-summary-february-2028-038-2075ab13",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2028-02-14T10:50:00+05:30",
@@ -2592,6 +2630,7 @@
   {
     "id": "968236d8-67d2-5dcd-af79-7fa252af8da7",
     "title": "Feature Adoption Summary - March 2028 #039",
+    "url": "https://example.com/reports/feature-adoption-summary-march-2028-039-968236d8",
     "type": "product",
     "status": "published",
     "createdAt": "2028-03-16T09:43:00+05:30",
@@ -2654,6 +2693,7 @@
   {
     "id": "c0e9f1f4-8511-5a90-a357-a01f53ccb5f1",
     "title": "Monthly Sales Report - April 2028 #040",
+    "url": "https://example.com/reports/monthly-sales-report-april-2028-040-c0e9f1f4",
     "type": "sales",
     "status": "draft",
     "createdAt": "2028-04-16T15:23:00+05:30",
@@ -2728,6 +2768,7 @@
   {
     "id": "61e1fc53-09a1-572d-b1f8-3782efd434e8",
     "title": "Regional Sales Performance - May 2028 #041",
+    "url": "https://example.com/reports/regional-sales-performance-may-2028-041-61e1fc53",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2028-05-13T13:15:00+05:30",
@@ -2790,6 +2831,7 @@
   {
     "id": "1eed739c-ad85-552c-88fb-53405fb8ec05",
     "title": "Quarterly Revenue Review - June 2028 #042",
+    "url": "https://example.com/reports/quarterly-revenue-review-june-2028-042-1eed739c",
     "type": "sales",
     "status": "draft",
     "createdAt": "2028-06-14T11:37:00+05:30",
@@ -2858,6 +2900,7 @@
   {
     "id": "51e8a1f3-d3ee-5f74-8090-aa46a0d87ba1",
     "title": "Operations Performance Report - July 2028 #043",
+    "url": "https://example.com/reports/operations-performance-report-july-2028-043-51e8a1f3",
     "type": "operations",
     "status": "archived",
     "createdAt": "2028-07-15T09:57:00+05:30",
@@ -2920,6 +2963,7 @@
   {
     "id": "f1cc2742-509b-5a72-a1b0-c6bdd523439e",
     "title": "Process Efficiency Review - August 2028 #044",
+    "url": "https://example.com/reports/process-efficiency-review-august-2028-044-f1cc2742",
     "type": "operations",
     "status": "published",
     "createdAt": "2028-08-14T14:46:00+05:30",
@@ -2982,6 +3026,7 @@
   {
     "id": "dd786767-4b03-5746-a7ec-bc0e9b64b470",
     "title": "Lead Generation Summary - September 2028 #045",
+    "url": "https://example.com/reports/lead-generation-summary-september-2028-045-dd786767",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2028-09-12T17:19:00+05:30",
@@ -3050,6 +3095,7 @@
   {
     "id": "4fdae3d2-9361-5f2c-942d-d6601c58cbf1",
     "title": "Expense Analysis - October 2028 #046",
+    "url": "https://example.com/reports/expense-analysis-october-2028-046-4fdae3d2",
     "type": "finance",
     "status": "archived",
     "createdAt": "2028-10-10T10:47:00+05:30",
@@ -3124,6 +3170,7 @@
   {
     "id": "6c8413e8-3fbc-5b92-a76f-02c6d1b18cee",
     "title": "Operations Performance Report - November 2028 #047",
+    "url": "https://example.com/reports/operations-performance-report-november-2028-047-6c8413e8",
     "type": "operations",
     "status": "published",
     "createdAt": "2028-11-13T09:22:00+05:30",
@@ -3192,6 +3239,7 @@
   {
     "id": "4cace7c8-4302-5b1b-aa99-442e479b0172",
     "title": "Operations Performance Report - December 2028 #048",
+    "url": "https://example.com/reports/operations-performance-report-december-2028-048-4cace7c8",
     "type": "operations",
     "status": "published",
     "createdAt": "2028-12-09T14:55:00+05:30",
@@ -3266,6 +3314,7 @@
   {
     "id": "014a9d7f-a160-58fc-a7a8-35001768cf1c",
     "title": "Process Efficiency Review - January 2029 #049",
+    "url": "https://example.com/reports/process-efficiency-review-january-2029-049-014a9d7f",
     "type": "operations",
     "status": "published",
     "createdAt": "2029-01-09T13:49:00+05:30",
@@ -3328,6 +3377,7 @@
   {
     "id": "70695a37-407a-5daf-ac24-63510281dd9d",
     "title": "Product Usage Report - February 2029 #050",
+    "url": "https://example.com/reports/product-usage-report-february-2029-050-70695a37",
     "type": "product",
     "status": "under_review",
     "createdAt": "2029-02-11T17:28:00+05:30",
@@ -3402,6 +3452,7 @@
   {
     "id": "060832d3-49cb-5abc-b594-e09057dff246",
     "title": "Product Health Review - March 2029 #051",
+    "url": "https://example.com/reports/product-health-review-march-2029-051-060832d3",
     "type": "product",
     "status": "published",
     "createdAt": "2029-03-13T18:12:00+05:30",
@@ -3470,6 +3521,7 @@
   {
     "id": "2078abc7-d433-537e-986a-ef0de9f29b83",
     "title": "User Activity Report - April 2029 #052",
+    "url": "https://example.com/reports/user-activity-report-april-2029-052-2078abc7",
     "type": "product",
     "status": "under_review",
     "createdAt": "2029-04-08T13:06:00+05:30",
@@ -3544,6 +3596,7 @@
   {
     "id": "d2d0571c-715b-503c-95fd-914160829a7c",
     "title": "Quarterly Budget Review - May 2029 #053",
+    "url": "https://example.com/reports/quarterly-budget-review-may-2029-053-d2d0571c",
     "type": "finance",
     "status": "published",
     "createdAt": "2029-05-11T11:14:00+05:30",
@@ -3606,6 +3659,7 @@
   {
     "id": "ac5c7be5-c4cd-5dc0-8c39-c431be200b86",
     "title": "Operations Performance Report - June 2029 #054",
+    "url": "https://example.com/reports/operations-performance-report-june-2029-054-ac5c7be5",
     "type": "operations",
     "status": "archived",
     "createdAt": "2029-06-10T17:18:00+05:30",
@@ -3680,6 +3734,7 @@
   {
     "id": "31798a4f-6871-527d-ad7b-d777b54cc405",
     "title": "Feature Adoption Summary - July 2029 #055",
+    "url": "https://example.com/reports/feature-adoption-summary-july-2029-055-31798a4f",
     "type": "product",
     "status": "published",
     "createdAt": "2029-07-07T10:17:00+05:30",
@@ -3748,6 +3803,7 @@
   {
     "id": "bbdbbdce-022c-539b-b516-a197095651e2",
     "title": "Expense Analysis - August 2029 #056",
+    "url": "https://example.com/reports/expense-analysis-august-2029-056-bbdbbdce",
     "type": "finance",
     "status": "published",
     "createdAt": "2029-08-09T10:48:00+05:30",
@@ -3822,6 +3878,7 @@
   {
     "id": "b923877b-a987-535f-93ac-844363062483",
     "title": "Quarterly Revenue Review - September 2029 #057",
+    "url": "https://example.com/reports/quarterly-revenue-review-september-2029-057-b923877b",
     "type": "sales",
     "status": "published",
     "createdAt": "2029-09-07T14:00:00+05:30",
@@ -3896,6 +3953,7 @@
   {
     "id": "3b77d565-f9af-5ae3-b674-4d904aff6644",
     "title": "Expense Analysis - October 2029 #058",
+    "url": "https://example.com/reports/expense-analysis-october-2029-058-3b77d565",
     "type": "finance",
     "status": "published",
     "createdAt": "2029-10-06T08:22:00+05:30",
@@ -3970,6 +4028,7 @@
   {
     "id": "c60d6c9d-08d4-5691-92eb-47f1dfcb18c8",
     "title": "Monthly Sales Report - November 2029 #059",
+    "url": "https://example.com/reports/monthly-sales-report-november-2029-059-c60d6c9d",
     "type": "sales",
     "status": "published",
     "createdAt": "2029-11-04T13:27:00+05:30",
@@ -4038,6 +4097,7 @@
   {
     "id": "b14448a2-c9c8-55fe-8ee2-9323a2ff7395",
     "title": "Product Usage Report - December 2029 #060",
+    "url": "https://example.com/reports/product-usage-report-december-2029-060-b14448a2",
     "type": "product",
     "status": "published",
     "createdAt": "2029-12-07T13:28:00+05:30",
@@ -4100,6 +4160,7 @@
   {
     "id": "bb943802-35c8-56cf-963e-26487f5e88c3",
     "title": "Monthly Service Delivery Report - January 2030 #061",
+    "url": "https://example.com/reports/monthly-service-delivery-report-january-2030-061-bb943802",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2030-01-06T13:23:00+05:30",
@@ -4168,6 +4229,7 @@
   {
     "id": "d2535174-1813-5a00-88ca-b259dd89839e",
     "title": "Monthly Financial Report - February 2030 #062",
+    "url": "https://example.com/reports/monthly-financial-report-february-2030-062-d2535174",
     "type": "finance",
     "status": "published",
     "createdAt": "2030-02-03T15:05:00+05:30",
@@ -4242,6 +4304,7 @@
   {
     "id": "4602f174-03b5-572c-bd78-8e36a2b629b1",
     "title": "Recruitment Performance Report - March 2030 #063",
+    "url": "https://example.com/reports/recruitment-performance-report-march-2030-063-4602f174",
     "type": "hr",
     "status": "published",
     "createdAt": "2030-03-06T14:45:00+05:30",
@@ -4316,6 +4379,7 @@
   {
     "id": "a807f21b-2546-5081-8d3e-e8e75abf6c3e",
     "title": "Workforce Analytics Summary - April 2030 #064",
+    "url": "https://example.com/reports/workforce-analytics-summary-april-2030-064-a807f21b",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2030-04-05T11:40:00+05:30",
@@ -4390,6 +4454,7 @@
   {
     "id": "02d180a6-5f62-51e0-915a-dffc2647229f",
     "title": "Workforce Analytics Summary - May 2030 #065",
+    "url": "https://example.com/reports/workforce-analytics-summary-may-2030-065-02d180a6",
     "type": "hr",
     "status": "draft",
     "createdAt": "2030-05-06T11:51:00+05:30",
@@ -4464,6 +4529,7 @@
   {
     "id": "3d4e33ec-b007-5997-95a5-588ebed76ff2",
     "title": "Monthly Financial Report - June 2030 #066",
+    "url": "https://example.com/reports/monthly-financial-report-june-2030-066-3d4e33ec",
     "type": "finance",
     "status": "published",
     "createdAt": "2030-06-04T14:55:00+05:30",
@@ -4538,6 +4604,7 @@
   {
     "id": "1f0137bd-5a99-57d7-99f8-7f7ccef1e7be",
     "title": "User Activity Report - July 2030 #067",
+    "url": "https://example.com/reports/user-activity-report-july-2030-067-1f0137bd",
     "type": "product",
     "status": "under_review",
     "createdAt": "2030-07-06T08:54:00+05:30",
@@ -4600,6 +4667,7 @@
   {
     "id": "6d14e7c2-d061-543e-96fe-7dcd275bb7bd",
     "title": "Operational KPI Summary - July 2030 #068",
+    "url": "https://example.com/reports/operational-kpi-summary-july-2030-068-6d14e7c2",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2030-08-05T13:48:00+05:30",
@@ -4662,6 +4730,7 @@
   {
     "id": "a197963a-0061-56f1-b1df-610554e0ac66",
     "title": "Workforce Analytics Summary - August 2030 #069",
+    "url": "https://example.com/reports/workforce-analytics-summary-august-2030-069-a197963a",
     "type": "hr",
     "status": "archived",
     "createdAt": "2030-09-03T08:23:00+05:30",
@@ -4730,6 +4799,7 @@
   {
     "id": "1e1734c1-564d-5ea0-b820-ac8f196fcc33",
     "title": "Product Sales Summary - September 2030 #070",
+    "url": "https://example.com/reports/product-sales-summary-september-2030-070-1e1734c1",
     "type": "sales",
     "status": "published",
     "createdAt": "2030-10-03T13:26:00+05:30",
@@ -4792,6 +4862,7 @@
   {
     "id": "52222add-1ceb-5037-bda7-209c06f0732a",
     "title": "Recruitment Performance Report - October 2030 #071",
+    "url": "https://example.com/reports/recruitment-performance-report-october-2030-071-52222add",
     "type": "hr",
     "status": "published",
     "createdAt": "2030-11-03T15:12:00+05:30",
@@ -4854,6 +4925,7 @@
   {
     "id": "ba21fc30-0b39-5218-8dde-e3dc00ed09ca",
     "title": "Channel Performance Review - November 2030 #072",
+    "url": "https://example.com/reports/channel-performance-review-november-2030-072-ba21fc30",
     "type": "marketing",
     "status": "published",
     "createdAt": "2030-11-29T13:59:00+05:30",
@@ -4922,6 +4994,7 @@
   {
     "id": "00153015-9a05-5a38-b26f-72b9fb18bfb8",
     "title": "Monthly HR Report - December 2030 #073",
+    "url": "https://example.com/reports/monthly-hr-report-december-2030-073-00153015",
     "type": "hr",
     "status": "draft",
     "createdAt": "2031-01-01T15:41:00+05:30",
@@ -4984,6 +5057,7 @@
   {
     "id": "76df1589-e333-5990-9d28-7de5b6e312c8",
     "title": "Quarterly Revenue Review - January 2031 #074",
+    "url": "https://example.com/reports/quarterly-revenue-review-january-2031-074-76df1589",
     "type": "sales",
     "status": "published",
     "createdAt": "2031-01-30T12:29:00+05:30",
@@ -5058,6 +5132,7 @@
   {
     "id": "a6336bf0-7dc3-5839-9d8c-7a41d6a41597",
     "title": "Operational KPI Summary - February 2031 #075",
+    "url": "https://example.com/reports/operational-kpi-summary-february-2031-075-a6336bf0",
     "type": "operations",
     "status": "archived",
     "createdAt": "2031-02-27T12:24:00+05:30",
@@ -5120,6 +5195,7 @@
   {
     "id": "0982c3c2-92c0-5c39-aafd-7f57afc2a349",
     "title": "Monthly HR Report - March 2031 #076",
+    "url": "https://example.com/reports/monthly-hr-report-march-2031-076-0982c3c2",
     "type": "hr",
     "status": "published",
     "createdAt": "2031-03-30T15:09:00+05:30",
@@ -5188,6 +5264,7 @@
   {
     "id": "cfd5c7e2-26f8-5601-ae94-959654ba3bc3",
     "title": "Monthly HR Report - April 2031 #077",
+    "url": "https://example.com/reports/monthly-hr-report-april-2031-077-cfd5c7e2",
     "type": "hr",
     "status": "archived",
     "createdAt": "2031-04-29T17:31:00+05:30",
@@ -5250,6 +5327,7 @@
   {
     "id": "5f2aace6-c4f6-55e5-8df2-12a659b0dec6",
     "title": "Channel Performance Review - May 2031 #078",
+    "url": "https://example.com/reports/channel-performance-review-may-2031-078-5f2aace6",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2031-05-28T15:02:00+05:30",
@@ -5318,6 +5396,7 @@
   {
     "id": "ba0f88cd-2d63-5cf3-ad11-ae01f126e392",
     "title": "Campaign Performance Report - June 2031 #079",
+    "url": "https://example.com/reports/campaign-performance-report-june-2031-079-ba0f88cd",
     "type": "marketing",
     "status": "published",
     "createdAt": "2031-07-01T14:52:00+05:30",
@@ -5380,6 +5459,7 @@
   {
     "id": "cfc7efbb-5b69-52eb-9d8a-95904c9c4fd7",
     "title": "Feature Adoption Summary - July 2031 #080",
+    "url": "https://example.com/reports/feature-adoption-summary-july-2031-080-cfc7efbb",
     "type": "product",
     "status": "draft",
     "createdAt": "2031-07-27T14:28:00+05:30",
@@ -5442,6 +5522,7 @@
   {
     "id": "6fddd645-45ed-5fb9-9cbe-7de1fc206c26",
     "title": "Employee Engagement Review - August 2031 #081",
+    "url": "https://example.com/reports/employee-engagement-review-august-2031-081-6fddd645",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2031-08-30T15:03:00+05:30",
@@ -5510,6 +5591,7 @@
   {
     "id": "33cbcf13-c0f8-581c-8c5e-ad83dc50cebe",
     "title": "Expense Analysis - September 2031 #082",
+    "url": "https://example.com/reports/expense-analysis-september-2031-082-33cbcf13",
     "type": "finance",
     "status": "published",
     "createdAt": "2031-09-28T13:05:00+05:30",
@@ -5584,6 +5666,7 @@
   {
     "id": "1ff0ba69-118b-546c-abea-7530837dad39",
     "title": "Channel Performance Review - October 2031 #083",
+    "url": "https://example.com/reports/channel-performance-review-october-2031-083-1ff0ba69",
     "type": "marketing",
     "status": "published",
     "createdAt": "2031-10-28T16:41:00+05:30",
@@ -5652,6 +5735,7 @@
   {
     "id": "62016756-a125-595d-b62d-d87ff24ec7fe",
     "title": "Operations Performance Report - November 2031 #084",
+    "url": "https://example.com/reports/operations-performance-report-november-2031-084-62016756",
     "type": "operations",
     "status": "draft",
     "createdAt": "2031-11-28T18:43:00+05:30",
@@ -5720,6 +5804,7 @@
   {
     "id": "0a812c2b-b74d-516c-93b8-d454d96b80e5",
     "title": "Quarterly Budget Review - December 2031 #085",
+    "url": "https://example.com/reports/quarterly-budget-review-december-2031-085-0a812c2b",
     "type": "finance",
     "status": "published",
     "createdAt": "2031-12-28T15:23:00+05:30",
@@ -5782,6 +5867,7 @@
   {
     "id": "baff5b41-03cd-5952-a6a3-96b15c069598",
     "title": "Employee Engagement Review - January 2032 #086",
+    "url": "https://example.com/reports/employee-engagement-review-january-2032-086-baff5b41",
     "type": "hr",
     "status": "published",
     "createdAt": "2032-01-25T14:05:00+05:30",
@@ -5850,6 +5936,7 @@
   {
     "id": "62053374-3c82-56c6-ae40-77d76e5f5071",
     "title": "Operational KPI Summary - February 2032 #087",
+    "url": "https://example.com/reports/operational-kpi-summary-february-2032-087-62053374",
     "type": "operations",
     "status": "published",
     "createdAt": "2032-02-26T08:14:00+05:30",
@@ -5912,6 +5999,7 @@
   {
     "id": "d817600b-913a-5e3a-89eb-1bd30da008c6",
     "title": "Employee Engagement Review - March 2032 #088",
+    "url": "https://example.com/reports/employee-engagement-review-march-2032-088-d817600b",
     "type": "hr",
     "status": "draft",
     "createdAt": "2032-03-26T10:50:00+05:30",
@@ -5986,6 +6074,7 @@
   {
     "id": "a08692bb-610a-5f31-857c-17225235de62",
     "title": "Campaign Performance Report - April 2032 #089",
+    "url": "https://example.com/reports/campaign-performance-report-april-2032-089-a08692bb",
     "type": "marketing",
     "status": "published",
     "createdAt": "2032-04-22T12:09:00+05:30",
@@ -6054,6 +6143,7 @@
   {
     "id": "5ea5cedc-f91b-5f48-93a2-60e80fe2621c",
     "title": "Channel Performance Review - May 2032 #090",
+    "url": "https://example.com/reports/channel-performance-review-may-2032-090-5ea5cedc",
     "type": "marketing",
     "status": "published",
     "createdAt": "2032-05-22T16:57:00+05:30",
@@ -6116,6 +6206,7 @@
   {
     "id": "e1fe9bd3-ee63-5a68-92f8-179092a7161d",
     "title": "User Activity Report - June 2032 #091",
+    "url": "https://example.com/reports/user-activity-report-june-2032-091-e1fe9bd3",
     "type": "product",
     "status": "published",
     "createdAt": "2032-06-24T09:08:00+05:30",
@@ -6184,6 +6275,7 @@
   {
     "id": "5721785c-8883-51de-bd9d-03bc03612c5a",
     "title": "Campaign Performance Report - July 2032 #092",
+    "url": "https://example.com/reports/campaign-performance-report-july-2032-092-5721785c",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2032-07-24T13:07:00+05:30",
@@ -6258,6 +6350,7 @@
   {
     "id": "34603234-13b2-57de-b1c8-c90bba860d76",
     "title": "User Activity Report - August 2032 #093",
+    "url": "https://example.com/reports/user-activity-report-august-2032-093-34603234",
     "type": "product",
     "status": "published",
     "createdAt": "2032-08-22T16:38:00+05:30",
@@ -6332,6 +6425,7 @@
   {
     "id": "0eb6eeea-5f2b-576c-8cc0-8602e62cc56a",
     "title": "Monthly HR Report - September 2032 #094",
+    "url": "https://example.com/reports/monthly-hr-report-september-2032-094-0eb6eeea",
     "type": "hr",
     "status": "archived",
     "createdAt": "2032-09-19T15:06:00+05:30",
@@ -6400,6 +6494,7 @@
   {
     "id": "7b242104-3a5f-575a-9da8-e9d421a0ac31",
     "title": "Product Sales Summary - October 2032 #095",
+    "url": "https://example.com/reports/product-sales-summary-october-2032-095-7b242104",
     "type": "sales",
     "status": "published",
     "createdAt": "2032-10-23T10:35:00+05:30",
@@ -6462,6 +6557,7 @@
   {
     "id": "d9939e2a-3b35-52b0-88b9-5c25d6b50c8c",
     "title": "Regional Sales Performance - November 2032 #096",
+    "url": "https://example.com/reports/regional-sales-performance-november-2032-096-d9939e2a",
     "type": "sales",
     "status": "published",
     "createdAt": "2032-11-20T13:12:00+05:30",
@@ -6530,6 +6626,7 @@
   {
     "id": "ebf1f9d7-4056-52e1-a3bb-cb17a20bb023",
     "title": "Expense Analysis - December 2032 #097",
+    "url": "https://example.com/reports/expense-analysis-december-2032-097-ebf1f9d7",
     "type": "finance",
     "status": "published",
     "createdAt": "2032-12-22T14:26:00+05:30",
@@ -6604,6 +6701,7 @@
   {
     "id": "3e74e4d5-da19-56e5-9bf7-1d7238ca0fa3",
     "title": "Product Health Review - January 2033 #098",
+    "url": "https://example.com/reports/product-health-review-january-2033-098-3e74e4d5",
     "type": "product",
     "status": "under_review",
     "createdAt": "2033-01-20T14:45:00+05:30",
@@ -6672,6 +6770,7 @@
   {
     "id": "676aab39-446c-595e-82af-8f29bc768310",
     "title": "Process Efficiency Review - February 2033 #099",
+    "url": "https://example.com/reports/process-efficiency-review-february-2033-099-676aab39",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2033-02-18T08:28:00+05:30",
@@ -6740,6 +6839,7 @@
   {
     "id": "265911e1-ea21-5523-addd-5cdaedda7197",
     "title": "Monthly Marketing Report - March 2033 #100",
+    "url": "https://example.com/reports/monthly-marketing-report-march-2033-100-265911e1",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2033-03-22T18:52:00+05:30",
@@ -6802,6 +6902,7 @@
   {
     "id": "eb229a85-65a7-52a7-894d-8180b72eb39b",
     "title": "Regional Sales Performance - April 2033 #101",
+    "url": "https://example.com/reports/regional-sales-performance-april-2033-101-eb229a85",
     "type": "sales",
     "status": "draft",
     "createdAt": "2033-04-21T12:44:00+05:30",
@@ -6870,6 +6971,7 @@
   {
     "id": "3eb79034-6661-5f05-8999-880ba597aac2",
     "title": "Recruitment Performance Report - May 2033 #102",
+    "url": "https://example.com/reports/recruitment-performance-report-may-2033-102-3eb79034",
     "type": "hr",
     "status": "published",
     "createdAt": "2033-05-19T18:48:00+05:30",
@@ -6932,6 +7034,7 @@
   {
     "id": "e54bbce6-14c5-51ec-81bf-271f12d4b7d2",
     "title": "Feature Adoption Summary - June 2033 #103",
+    "url": "https://example.com/reports/feature-adoption-summary-june-2033-103-e54bbce6",
     "type": "product",
     "status": "draft",
     "createdAt": "2033-06-19T18:19:00+05:30",
@@ -7006,6 +7109,7 @@
   {
     "id": "b2cdb24f-89fd-53a4-83b8-571467ce2f36",
     "title": "Channel Performance Review - July 2033 #104",
+    "url": "https://example.com/reports/channel-performance-review-july-2033-104-b2cdb24f",
     "type": "marketing",
     "status": "published",
     "createdAt": "2033-07-19T10:41:00+05:30",
@@ -7080,6 +7184,7 @@
   {
     "id": "e58e71ad-800c-5ba2-8fd6-d911fcd22294",
     "title": "Product Sales Summary - August 2033 #105",
+    "url": "https://example.com/reports/product-sales-summary-august-2033-105-e58e71ad",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2033-08-15T18:56:00+05:30",
@@ -7148,6 +7253,7 @@
   {
     "id": "bec10a41-7945-580d-bcab-fd0e8f6ad769",
     "title": "Quarterly Budget Review - September 2033 #106",
+    "url": "https://example.com/reports/quarterly-budget-review-september-2033-106-bec10a41",
     "type": "finance",
     "status": "published",
     "createdAt": "2033-09-14T17:04:00+05:30",
@@ -7210,6 +7316,7 @@
   {
     "id": "69bca29e-5647-5825-9ea0-29fe2ba430a9",
     "title": "Quarterly Budget Review - October 2033 #107",
+    "url": "https://example.com/reports/quarterly-budget-review-october-2033-107-69bca29e",
     "type": "finance",
     "status": "draft",
     "createdAt": "2033-10-17T17:40:00+05:30",
@@ -7284,6 +7391,7 @@
   {
     "id": "c348c5ca-04d1-5d27-9d34-3e80593f9409",
     "title": "Monthly Financial Report - November 2033 #108",
+    "url": "https://example.com/reports/monthly-financial-report-november-2033-108-c348c5ca",
     "type": "finance",
     "status": "published",
     "createdAt": "2033-11-13T13:51:00+05:30",
@@ -7352,6 +7460,7 @@
   {
     "id": "8adc57aa-69c1-547d-92fb-5d0d53ec2556",
     "title": "Process Efficiency Review - December 2033 #109",
+    "url": "https://example.com/reports/process-efficiency-review-december-2033-109-8adc57aa",
     "type": "operations",
     "status": "published",
     "createdAt": "2033-12-13T16:51:00+05:30",
@@ -7426,6 +7535,7 @@
   {
     "id": "bfa84f4b-dbc2-557e-8328-036a2815f56e",
     "title": "Monthly Financial Report - January 2034 #110",
+    "url": "https://example.com/reports/monthly-financial-report-january-2034-110-bfa84f4b",
     "type": "finance",
     "status": "published",
     "createdAt": "2034-01-16T11:29:00+05:30",
@@ -7494,6 +7604,7 @@
   {
     "id": "f6e4c832-ab35-5525-93ca-7eb7216890eb",
     "title": "Expense Analysis - February 2034 #111",
+    "url": "https://example.com/reports/expense-analysis-february-2034-111-f6e4c832",
     "type": "finance",
     "status": "published",
     "createdAt": "2034-02-11T11:57:00+05:30",
@@ -7568,6 +7679,7 @@
   {
     "id": "e366467b-bb6a-585e-9b95-14997d4524c7",
     "title": "Monthly HR Report - March 2034 #112",
+    "url": "https://example.com/reports/monthly-hr-report-march-2034-112-e366467b",
     "type": "hr",
     "status": "archived",
     "createdAt": "2034-03-13T10:28:00+05:30",
@@ -7636,6 +7748,7 @@
   {
     "id": "8780776c-bab0-5dcd-bd7f-a89982973e64",
     "title": "Monthly Sales Report - April 2034 #113",
+    "url": "https://example.com/reports/monthly-sales-report-april-2034-113-8780776c",
     "type": "sales",
     "status": "published",
     "createdAt": "2034-04-13T08:25:00+05:30",
@@ -7704,6 +7817,7 @@
   {
     "id": "67548f9d-3bfa-50b5-891d-132abe66f94e",
     "title": "Regional Sales Performance - May 2034 #114",
+    "url": "https://example.com/reports/regional-sales-performance-may-2034-114-67548f9d",
     "type": "sales",
     "status": "published",
     "createdAt": "2034-05-12T15:03:00+05:30",
@@ -7766,6 +7880,7 @@
   {
     "id": "a2835eda-e00a-55d9-bc5a-41e52b887e6e",
     "title": "Recruitment Performance Report - June 2034 #115",
+    "url": "https://example.com/reports/recruitment-performance-report-june-2034-115-a2835eda",
     "type": "hr",
     "status": "draft",
     "createdAt": "2034-06-11T12:24:00+05:30",
@@ -7828,6 +7943,7 @@
   {
     "id": "ad8b8ba0-65e1-5e75-81db-de9e140a44c3",
     "title": "Workforce Analytics Summary - July 2034 #116",
+    "url": "https://example.com/reports/workforce-analytics-summary-july-2034-116-ad8b8ba0",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2034-07-13T08:51:00+05:30",
@@ -7896,6 +8012,7 @@
   {
     "id": "b1e77e1d-d345-5f02-81c1-e4b8c92f01cd",
     "title": "Product Health Review - August 2034 #117",
+    "url": "https://example.com/reports/product-health-review-august-2034-117-b1e77e1d",
     "type": "product",
     "status": "published",
     "createdAt": "2034-08-14T11:53:00+05:30",
@@ -7964,6 +8081,7 @@
   {
     "id": "fb36eeae-325c-52e3-863a-4f0e13cbc471",
     "title": "Cash Flow Summary - September 2034 #118",
+    "url": "https://example.com/reports/cash-flow-summary-september-2034-118-fb36eeae",
     "type": "finance",
     "status": "archived",
     "createdAt": "2034-09-09T13:45:00+05:30",
@@ -8038,6 +8156,7 @@
   {
     "id": "58c4eb41-c19f-55c8-8681-5661d0f4e0c5",
     "title": "Regional Sales Performance - October 2034 #119",
+    "url": "https://example.com/reports/regional-sales-performance-october-2034-119-58c4eb41",
     "type": "sales",
     "status": "published",
     "createdAt": "2034-10-10T17:20:00+05:30",
@@ -8112,6 +8231,7 @@
   {
     "id": "9e60d8b6-eef7-54b2-b73e-8ec92f3f3037",
     "title": "Product Usage Report - November 2034 #120",
+    "url": "https://example.com/reports/product-usage-report-november-2034-120-9e60d8b6",
     "type": "product",
     "status": "published",
     "createdAt": "2034-11-11T15:46:00+05:30",
@@ -8180,6 +8300,7 @@
   {
     "id": "fcfa9034-0ee2-5012-8b55-f362773bbeff",
     "title": "Expense Analysis - December 2034 #121",
+    "url": "https://example.com/reports/expense-analysis-december-2034-121-fcfa9034",
     "type": "finance",
     "status": "archived",
     "createdAt": "2034-12-08T16:57:00+05:30",
@@ -8242,6 +8363,7 @@
   {
     "id": "728e7163-5b7b-5e55-ae33-8ab058b1a853",
     "title": "Quarterly Revenue Review - January 2035 #122",
+    "url": "https://example.com/reports/quarterly-revenue-review-january-2035-122-728e7163",
     "type": "sales",
     "status": "draft",
     "createdAt": "2035-01-11T16:53:00+05:30",
@@ -8310,6 +8432,7 @@
   {
     "id": "e2da19c1-02a5-51b7-a585-e79284742e3c",
     "title": "Feature Adoption Summary - February 2035 #123",
+    "url": "https://example.com/reports/feature-adoption-summary-february-2035-123-e2da19c1",
     "type": "product",
     "status": "under_review",
     "createdAt": "2035-02-08T14:23:00+05:30",
@@ -8372,6 +8495,7 @@
   {
     "id": "e099e60d-af55-5675-b52e-c33dcaf056c6",
     "title": "Recruitment Performance Report - March 2035 #124",
+    "url": "https://example.com/reports/recruitment-performance-report-march-2035-124-e099e60d",
     "type": "hr",
     "status": "archived",
     "createdAt": "2035-03-11T12:05:00+05:30",
@@ -8440,6 +8564,7 @@
   {
     "id": "3db14ae4-e369-5ca4-b89b-968332d2f7e7",
     "title": "Process Efficiency Review - April 2035 #125",
+    "url": "https://example.com/reports/process-efficiency-review-april-2035-125-3db14ae4",
     "type": "operations",
     "status": "draft",
     "createdAt": "2035-04-11T15:58:00+05:30",
@@ -8502,6 +8627,7 @@
   {
     "id": "064a1701-2287-5a9f-98eb-274d247ef9cc",
     "title": "Channel Performance Review - May 2035 #126",
+    "url": "https://example.com/reports/channel-performance-review-may-2035-126-064a1701",
     "type": "marketing",
     "status": "published",
     "createdAt": "2035-05-11T17:43:00+05:30",
@@ -8576,6 +8702,7 @@
   {
     "id": "9aae2356-25cb-59c2-8364-196f62ec76ea",
     "title": "Monthly Sales Report - June 2035 #127",
+    "url": "https://example.com/reports/monthly-sales-report-june-2035-127-9aae2356",
     "type": "sales",
     "status": "draft",
     "createdAt": "2035-06-07T14:47:00+05:30",
@@ -8644,6 +8771,7 @@
   {
     "id": "8af5e28a-66ae-5e11-91a8-da06356d0ef4",
     "title": "Channel Performance Review - July 2035 #128",
+    "url": "https://example.com/reports/channel-performance-review-july-2035-128-8af5e28a",
     "type": "marketing",
     "status": "published",
     "createdAt": "2035-07-06T18:01:00+05:30",
@@ -8706,6 +8834,7 @@
   {
     "id": "9b245307-bfb2-555d-86de-bda9657ed017",
     "title": "Cash Flow Summary - August 2035 #129",
+    "url": "https://example.com/reports/cash-flow-summary-august-2035-129-9b245307",
     "type": "finance",
     "status": "archived",
     "createdAt": "2035-08-08T16:01:00+05:30",
@@ -8780,6 +8909,7 @@
   {
     "id": "54e9b419-1743-5d81-847c-d36263dabdde",
     "title": "Product Usage Report - September 2035 #130",
+    "url": "https://example.com/reports/product-usage-report-september-2035-130-54e9b419",
     "type": "product",
     "status": "archived",
     "createdAt": "2035-09-06T18:06:00+05:30",
@@ -8848,6 +8978,7 @@
   {
     "id": "147fbd01-4b4e-5605-a0a8-97b65584dc61",
     "title": "Monthly Service Delivery Report - October 2035 #131",
+    "url": "https://example.com/reports/monthly-service-delivery-report-october-2035-131-147fbd01",
     "type": "operations",
     "status": "archived",
     "createdAt": "2035-10-08T17:52:00+05:30",
@@ -8910,6 +9041,7 @@
   {
     "id": "24f23edf-bfeb-5afe-b43b-74dfa5902b77",
     "title": "Product Sales Summary - November 2035 #132",
+    "url": "https://example.com/reports/product-sales-summary-november-2035-132-24f23edf",
     "type": "sales",
     "status": "published",
     "createdAt": "2035-11-04T12:26:00+05:30",
@@ -8978,6 +9110,7 @@
   {
     "id": "6e30efbf-d13d-5d5a-b98d-115b29a9fd26",
     "title": "Operational KPI Summary - December 2035 #133",
+    "url": "https://example.com/reports/operational-kpi-summary-december-2035-133-6e30efbf",
     "type": "operations",
     "status": "archived",
     "createdAt": "2035-12-05T10:49:00+05:30",
@@ -9040,6 +9173,7 @@
   {
     "id": "4a82b35d-f616-5a58-9607-0b1df45d44d7",
     "title": "Process Efficiency Review - January 2036 #134",
+    "url": "https://example.com/reports/process-efficiency-review-january-2036-134-4a82b35d",
     "type": "operations",
     "status": "published",
     "createdAt": "2036-01-06T11:46:00+05:30",
@@ -9108,6 +9242,7 @@
   {
     "id": "7ddf049b-3020-5651-9c6c-405b354a0286",
     "title": "Monthly Financial Report - January 2036 #135",
+    "url": "https://example.com/reports/monthly-financial-report-january-2036-135-7ddf049b",
     "type": "finance",
     "status": "published",
     "createdAt": "2036-02-03T11:10:00+05:30",
@@ -9176,6 +9311,7 @@
   {
     "id": "d054b7c4-c3be-5552-a9e9-bcd046d0cbed",
     "title": "Quarterly Revenue Review - March 2036 #136",
+    "url": "https://example.com/reports/quarterly-revenue-review-march-2036-136-d054b7c4",
     "type": "sales",
     "status": "archived",
     "createdAt": "2036-03-03T11:44:00+05:30",
@@ -9250,6 +9386,7 @@
   {
     "id": "8e603743-66bd-5027-b7f1-d19ee29031c9",
     "title": "Recruitment Performance Report - March 2036 #137",
+    "url": "https://example.com/reports/recruitment-performance-report-march-2036-137-8e603743",
     "type": "hr",
     "status": "published",
     "createdAt": "2036-04-04T13:15:00+05:30",
@@ -9312,6 +9449,7 @@
   {
     "id": "aef6dfae-af72-5c11-b332-a7969fdcbd11",
     "title": "Regional Sales Performance - April 2036 #138",
+    "url": "https://example.com/reports/regional-sales-performance-april-2036-138-aef6dfae",
     "type": "sales",
     "status": "published",
     "createdAt": "2036-05-03T14:47:00+05:30",
@@ -9374,6 +9512,7 @@
   {
     "id": "32a7f45e-54df-51d8-a51a-bc8f447f2a94",
     "title": "Operational KPI Summary - May 2036 #139",
+    "url": "https://example.com/reports/operational-kpi-summary-may-2036-139-32a7f45e",
     "type": "operations",
     "status": "published",
     "createdAt": "2036-06-01T09:08:00+05:30",
@@ -9448,6 +9587,7 @@
   {
     "id": "2d1881a5-3a2c-5f19-add1-dd0eebeae519",
     "title": "User Activity Report - June 2036 #140",
+    "url": "https://example.com/reports/user-activity-report-june-2036-140-2d1881a5",
     "type": "product",
     "status": "published",
     "createdAt": "2036-07-04T16:44:00+05:30",
@@ -9522,6 +9662,7 @@
   {
     "id": "e10400ef-da06-51dc-a785-9d021b185b21",
     "title": "Employee Engagement Review - July 2036 #141",
+    "url": "https://example.com/reports/employee-engagement-review-july-2036-141-e10400ef",
     "type": "hr",
     "status": "published",
     "createdAt": "2036-08-02T11:05:00+05:30",
@@ -9590,6 +9731,7 @@
   {
     "id": "14ca6822-ac20-5d1f-848a-f69f55751cf5",
     "title": "Monthly Marketing Report - August 2036 #142",
+    "url": "https://example.com/reports/monthly-marketing-report-august-2036-142-14ca6822",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2036-09-01T09:06:00+05:30",
@@ -9664,6 +9806,7 @@
   {
     "id": "a3f29b8c-e16c-54cc-b919-ea87f38e9505",
     "title": "Quarterly Revenue Review - September 2036 #143",
+    "url": "https://example.com/reports/quarterly-revenue-review-september-2036-143-a3f29b8c",
     "type": "sales",
     "status": "draft",
     "createdAt": "2036-10-01T18:37:00+05:30",
@@ -9738,6 +9881,7 @@
   {
     "id": "bbcb7d3b-3ae4-51f9-8dea-3d88803004cc",
     "title": "Cash Flow Summary - October 2036 #144",
+    "url": "https://example.com/reports/cash-flow-summary-october-2036-144-bbcb7d3b",
     "type": "finance",
     "status": "draft",
     "createdAt": "2036-11-01T13:45:00+05:30",
@@ -9812,6 +9956,7 @@
   {
     "id": "683c2182-ecce-59b4-958d-d5b46cf2fefe",
     "title": "Quarterly Budget Review - November 2036 #145",
+    "url": "https://example.com/reports/quarterly-budget-review-november-2036-145-683c2182",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2036-11-28T12:48:00+05:30",
@@ -9874,6 +10019,7 @@
   {
     "id": "4f577bd8-7e9c-5698-96d8-9d6cac7b1d82",
     "title": "Process Efficiency Review - December 2036 #146",
+    "url": "https://example.com/reports/process-efficiency-review-december-2036-146-4f577bd8",
     "type": "operations",
     "status": "published",
     "createdAt": "2036-12-27T12:12:00+05:30",
@@ -9948,6 +10094,7 @@
   {
     "id": "b1cbbd3b-40bf-5ca8-81a0-841f7fa748e7",
     "title": "Cash Flow Summary - January 2037 #147",
+    "url": "https://example.com/reports/cash-flow-summary-january-2037-147-b1cbbd3b",
     "type": "finance",
     "status": "published",
     "createdAt": "2037-01-30T18:19:00+05:30",
@@ -10016,6 +10163,7 @@
   {
     "id": "de763bba-5b9f-5fe7-b3a9-a8c5d9e06a81",
     "title": "Recruitment Performance Report - February 2037 #148",
+    "url": "https://example.com/reports/recruitment-performance-report-february-2037-148-de763bba",
     "type": "hr",
     "status": "archived",
     "createdAt": "2037-02-25T18:22:00+05:30",
@@ -10084,6 +10232,7 @@
   {
     "id": "e480180b-862d-5f06-a94d-dcbb292b21e4",
     "title": "Product Sales Summary - March 2037 #149",
+    "url": "https://example.com/reports/product-sales-summary-march-2037-149-e480180b",
     "type": "sales",
     "status": "draft",
     "createdAt": "2037-03-27T11:42:00+05:30",
@@ -10158,6 +10307,7 @@
   {
     "id": "062cca93-e340-5495-8df4-9b6ee007a418",
     "title": "Regional Sales Performance - April 2037 #150",
+    "url": "https://example.com/reports/regional-sales-performance-april-2037-150-062cca93",
     "type": "sales",
     "status": "archived",
     "createdAt": "2037-04-30T08:41:00+05:30",
@@ -10232,6 +10382,7 @@
   {
     "id": "c42d5d4b-288e-5e88-9caa-a90e5d891697",
     "title": "Feature Adoption Summary - May 2037 #151",
+    "url": "https://example.com/reports/feature-adoption-summary-may-2037-151-c42d5d4b",
     "type": "product",
     "status": "published",
     "createdAt": "2037-05-30T16:09:00+05:30",
@@ -10294,6 +10445,7 @@
   {
     "id": "462b88fc-bef7-57b7-adb5-eb7cefaa1777",
     "title": "Cash Flow Summary - June 2037 #152",
+    "url": "https://example.com/reports/cash-flow-summary-june-2037-152-462b88fc",
     "type": "finance",
     "status": "draft",
     "createdAt": "2037-06-29T09:18:00+05:30",
@@ -10368,6 +10520,7 @@
   {
     "id": "977c2692-088d-5665-9c21-619c57dbeafa",
     "title": "Monthly Financial Report - July 2037 #153",
+    "url": "https://example.com/reports/monthly-financial-report-july-2037-153-977c2692",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2037-07-27T10:43:00+05:30",
@@ -10442,6 +10595,7 @@
   {
     "id": "ce86f8cb-81c2-5ab7-b065-63cfb8458b0b",
     "title": "Regional Sales Performance - August 2037 #154",
+    "url": "https://example.com/reports/regional-sales-performance-august-2037-154-ce86f8cb",
     "type": "sales",
     "status": "published",
     "createdAt": "2037-08-25T13:25:00+05:30",
@@ -10504,6 +10658,7 @@
   {
     "id": "324b9496-0a70-595f-9757-f34342f76bfe",
     "title": "Cash Flow Summary - September 2037 #155",
+    "url": "https://example.com/reports/cash-flow-summary-september-2037-155-324b9496",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2037-09-23T12:23:00+05:30",
@@ -10566,6 +10721,7 @@
   {
     "id": "d695a121-a768-5cf9-be08-c7f747fa49d4",
     "title": "Monthly HR Report - October 2037 #156",
+    "url": "https://example.com/reports/monthly-hr-report-october-2037-156-d695a121",
     "type": "hr",
     "status": "archived",
     "createdAt": "2037-10-26T11:33:00+05:30",
@@ -10634,6 +10790,7 @@
   {
     "id": "a8543240-4efc-5f28-99df-205dd576a7c8",
     "title": "Regional Sales Performance - November 2037 #157",
+    "url": "https://example.com/reports/regional-sales-performance-november-2037-157-a8543240",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2037-11-25T11:37:00+05:30",
@@ -10696,6 +10853,7 @@
   {
     "id": "56cfa342-71ce-539f-a314-79dda365ca53",
     "title": "Monthly Financial Report - December 2037 #158",
+    "url": "https://example.com/reports/monthly-financial-report-december-2037-158-56cfa342",
     "type": "finance",
     "status": "published",
     "createdAt": "2037-12-25T10:14:00+05:30",
@@ -10764,6 +10922,7 @@
   {
     "id": "47228e55-ab36-52da-9786-e534de282a08",
     "title": "Quarterly Revenue Review - January 2038 #159",
+    "url": "https://example.com/reports/quarterly-revenue-review-january-2038-159-47228e55",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2038-01-25T17:02:00+05:30",
@@ -10838,6 +10997,7 @@
   {
     "id": "1ea1b0fd-0b67-5e06-ab97-c2e48536b6f7",
     "title": "Process Efficiency Review - February 2038 #160",
+    "url": "https://example.com/reports/process-efficiency-review-february-2038-160-1ea1b0fd",
     "type": "operations",
     "status": "archived",
     "createdAt": "2038-02-22T17:56:00+05:30",
@@ -10912,6 +11072,7 @@
   {
     "id": "d5b0030e-e68f-52c2-ae26-91d9c4c8a8ce",
     "title": "Recruitment Performance Report - March 2038 #161",
+    "url": "https://example.com/reports/recruitment-performance-report-march-2038-161-d5b0030e",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2038-03-24T16:35:00+05:30",
@@ -10980,6 +11141,7 @@
   {
     "id": "d9b31426-0d20-550a-9095-633124689eaf",
     "title": "Product Sales Summary - April 2038 #162",
+    "url": "https://example.com/reports/product-sales-summary-april-2038-162-d9b31426",
     "type": "sales",
     "status": "published",
     "createdAt": "2038-04-24T17:27:00+05:30",
@@ -11042,6 +11204,7 @@
   {
     "id": "31c293e7-caa3-5f41-b101-c204a45f86a0",
     "title": "Workforce Analytics Summary - May 2038 #163",
+    "url": "https://example.com/reports/workforce-analytics-summary-may-2038-163-31c293e7",
     "type": "hr",
     "status": "draft",
     "createdAt": "2038-05-21T13:15:00+05:30",
@@ -11116,6 +11279,7 @@
   {
     "id": "3d884885-a519-525c-8091-3ff9245d79e2",
     "title": "Operations Performance Report - June 2038 #164",
+    "url": "https://example.com/reports/operations-performance-report-june-2038-164-3d884885",
     "type": "operations",
     "status": "draft",
     "createdAt": "2038-06-24T12:21:00+05:30",
@@ -11178,6 +11342,7 @@
   {
     "id": "56ee4bc7-d297-52d4-af97-1fb052a215c7",
     "title": "Feature Adoption Summary - July 2038 #165",
+    "url": "https://example.com/reports/feature-adoption-summary-july-2038-165-56ee4bc7",
     "type": "product",
     "status": "published",
     "createdAt": "2038-07-22T14:22:00+05:30",
@@ -11252,6 +11417,7 @@
   {
     "id": "efc13acd-b822-5e62-9cbd-81aae295cc75",
     "title": "Expense Analysis - August 2038 #166",
+    "url": "https://example.com/reports/expense-analysis-august-2038-166-efc13acd",
     "type": "finance",
     "status": "published",
     "createdAt": "2038-08-20T09:07:00+05:30",
@@ -11314,6 +11480,7 @@
   {
     "id": "d915f610-2e75-5a37-b78d-aa66e3e155b8",
     "title": "Monthly Service Delivery Report - September 2038 #167",
+    "url": "https://example.com/reports/monthly-service-delivery-report-september-2038-167-d915f610",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2038-09-21T18:49:00+05:30",
@@ -11376,6 +11543,7 @@
   {
     "id": "38a2be79-30bf-5530-938c-a7185f93da39",
     "title": "Employee Engagement Review - October 2038 #168",
+    "url": "https://example.com/reports/employee-engagement-review-october-2038-168-38a2be79",
     "type": "hr",
     "status": "published",
     "createdAt": "2038-10-19T15:27:00+05:30",
@@ -11438,6 +11606,7 @@
   {
     "id": "7ac2ee31-13c9-541e-87d3-680558276240",
     "title": "Monthly Financial Report - November 2038 #169",
+    "url": "https://example.com/reports/monthly-financial-report-november-2038-169-7ac2ee31",
     "type": "finance",
     "status": "draft",
     "createdAt": "2038-11-18T18:33:00+05:30",
@@ -11512,6 +11681,7 @@
   {
     "id": "820ab165-8ff2-51b2-9d6e-09d1150f033b",
     "title": "Workforce Analytics Summary - December 2038 #170",
+    "url": "https://example.com/reports/workforce-analytics-summary-december-2038-170-820ab165",
     "type": "hr",
     "status": "published",
     "createdAt": "2038-12-19T13:43:00+05:30",
@@ -11586,6 +11756,7 @@
   {
     "id": "4ac85ff5-2d6c-5935-9d29-8fb5e35157ad",
     "title": "User Activity Report - January 2039 #171",
+    "url": "https://example.com/reports/user-activity-report-january-2039-171-4ac85ff5",
     "type": "product",
     "status": "under_review",
     "createdAt": "2039-01-19T13:47:00+05:30",
@@ -11660,6 +11831,7 @@
   {
     "id": "a886d0d3-3e58-5227-a1c3-a8889f17bbf2",
     "title": "Expense Analysis - February 2039 #172",
+    "url": "https://example.com/reports/expense-analysis-february-2039-172-a886d0d3",
     "type": "finance",
     "status": "archived",
     "createdAt": "2039-02-17T11:15:00+05:30",
@@ -11734,6 +11906,7 @@
   {
     "id": "1d77fc0a-1deb-5ca2-a4e4-56ac0a9fca75",
     "title": "Recruitment Performance Report - March 2039 #173",
+    "url": "https://example.com/reports/recruitment-performance-report-march-2039-173-1d77fc0a",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2039-03-20T12:23:00+05:30",
@@ -11802,6 +11975,7 @@
   {
     "id": "35350548-ad31-5767-8a5d-3c7ca7da876f",
     "title": "Quarterly Budget Review - April 2039 #174",
+    "url": "https://example.com/reports/quarterly-budget-review-april-2039-174-35350548",
     "type": "finance",
     "status": "published",
     "createdAt": "2039-04-19T11:10:00+05:30",
@@ -11876,6 +12050,7 @@
   {
     "id": "66c75176-b667-51eb-929e-4897bc8db9b4",
     "title": "Process Efficiency Review - May 2039 #175",
+    "url": "https://example.com/reports/process-efficiency-review-may-2039-175-66c75176",
     "type": "operations",
     "status": "draft",
     "createdAt": "2039-05-17T13:01:00+05:30",
@@ -11938,6 +12113,7 @@
   {
     "id": "b66a66b7-00ec-54f8-93c9-9c9f1321825f",
     "title": "User Activity Report - June 2039 #176",
+    "url": "https://example.com/reports/user-activity-report-june-2039-176-b66a66b7",
     "type": "product",
     "status": "archived",
     "createdAt": "2039-06-15T10:03:00+05:30",
@@ -12006,6 +12182,7 @@
   {
     "id": "9a6dc2ef-3fc4-5cf9-b499-e8cb35ec2eb4",
     "title": "Product Usage Report - July 2039 #177",
+    "url": "https://example.com/reports/product-usage-report-july-2039-177-9a6dc2ef",
     "type": "product",
     "status": "published",
     "createdAt": "2039-07-16T18:46:00+05:30",
@@ -12068,6 +12245,7 @@
   {
     "id": "b2468cd4-90fb-55a8-b279-5c91d8f58da0",
     "title": "Regional Sales Performance - August 2039 #178",
+    "url": "https://example.com/reports/regional-sales-performance-august-2039-178-b2468cd4",
     "type": "sales",
     "status": "draft",
     "createdAt": "2039-08-18T10:23:00+05:30",
@@ -12130,6 +12308,7 @@
   {
     "id": "4822ea0e-4cb8-5eeb-b15a-133ad9793841",
     "title": "Lead Generation Summary - September 2039 #179",
+    "url": "https://example.com/reports/lead-generation-summary-september-2039-179-4822ea0e",
     "type": "marketing",
     "status": "published",
     "createdAt": "2039-09-13T14:22:00+05:30",
@@ -12204,6 +12383,7 @@
   {
     "id": "bf041f9c-2413-56f8-8506-8ce9ccfd1281",
     "title": "Monthly HR Report - October 2039 #180",
+    "url": "https://example.com/reports/monthly-hr-report-october-2039-180-bf041f9c",
     "type": "hr",
     "status": "published",
     "createdAt": "2039-10-13T17:54:00+05:30",
@@ -12272,6 +12452,7 @@
   {
     "id": "bdbbf7aa-79a8-50c4-b399-4b738c7adc80",
     "title": "Monthly Sales Report - November 2039 #181",
+    "url": "https://example.com/reports/monthly-sales-report-november-2039-181-bdbbf7aa",
     "type": "sales",
     "status": "draft",
     "createdAt": "2039-11-15T11:06:00+05:30",
@@ -12334,6 +12515,7 @@
   {
     "id": "f508c05e-1e3d-5dc8-adf9-418d6095bfeb",
     "title": "Process Efficiency Review - December 2039 #182",
+    "url": "https://example.com/reports/process-efficiency-review-december-2039-182-f508c05e",
     "type": "operations",
     "status": "archived",
     "createdAt": "2039-12-16T12:33:00+05:30",
@@ -12396,6 +12578,7 @@
   {
     "id": "07269874-622f-5fd2-a9c5-bb56b0fc1cf9",
     "title": "Expense Analysis - January 2040 #183",
+    "url": "https://example.com/reports/expense-analysis-january-2040-183-07269874",
     "type": "finance",
     "status": "draft",
     "createdAt": "2040-01-12T16:38:00+05:30",
@@ -12464,6 +12647,7 @@
   {
     "id": "d2ab91d7-7c74-5a56-8377-ed16f9a7e075",
     "title": "Recruitment Performance Report - February 2040 #184",
+    "url": "https://example.com/reports/recruitment-performance-report-february-2040-184-d2ab91d7",
     "type": "hr",
     "status": "published",
     "createdAt": "2040-02-12T08:19:00+05:30",
@@ -12526,6 +12710,7 @@
   {
     "id": "b9000d7e-073c-5e09-8e4d-aa73151ba9dc",
     "title": "Monthly Financial Report - March 2040 #185",
+    "url": "https://example.com/reports/monthly-financial-report-march-2040-185-b9000d7e",
     "type": "finance",
     "status": "published",
     "createdAt": "2040-03-13T09:36:00+05:30",
@@ -12594,6 +12779,7 @@
   {
     "id": "609cbbc8-b352-54c8-94f1-518f5255ca8f",
     "title": "Regional Sales Performance - April 2040 #186",
+    "url": "https://example.com/reports/regional-sales-performance-april-2040-186-609cbbc8",
     "type": "sales",
     "status": "published",
     "createdAt": "2040-04-13T08:19:00+05:30",
@@ -12668,6 +12854,7 @@
   {
     "id": "843a12aa-e65f-511d-8fb8-cb143b13b000",
     "title": "Product Health Review - May 2040 #187",
+    "url": "https://example.com/reports/product-health-review-may-2040-187-843a12aa",
     "type": "product",
     "status": "published",
     "createdAt": "2040-05-12T09:25:00+05:30",
@@ -12742,6 +12929,7 @@
   {
     "id": "31aada42-01b6-5c19-b797-482c9a64166d",
     "title": "Product Health Review - June 2040 #188",
+    "url": "https://example.com/reports/product-health-review-june-2040-188-31aada42",
     "type": "product",
     "status": "archived",
     "createdAt": "2040-06-10T13:39:00+05:30",
@@ -12810,6 +12998,7 @@
   {
     "id": "cb84793d-8ad2-5ef7-9792-9e5209a10f09",
     "title": "Monthly Sales Report - July 2040 #189",
+    "url": "https://example.com/reports/monthly-sales-report-july-2040-189-cb84793d",
     "type": "sales",
     "status": "draft",
     "createdAt": "2040-07-13T11:13:00+05:30",
@@ -12884,6 +13073,7 @@
   {
     "id": "3407ae1d-d177-5a87-b9f8-2a6f59fc51bf",
     "title": "Channel Performance Review - August 2040 #190",
+    "url": "https://example.com/reports/channel-performance-review-august-2040-190-3407ae1d",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2040-08-11T16:45:00+05:30",
@@ -12946,6 +13136,7 @@
   {
     "id": "36786e33-0e81-54d3-bd61-ffb9c4468ba1",
     "title": "Monthly Marketing Report - September 2040 #191",
+    "url": "https://example.com/reports/monthly-marketing-report-september-2040-191-36786e33",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2040-09-08T16:17:00+05:30",
@@ -13008,6 +13199,7 @@
   {
     "id": "d5a8e347-1f60-5550-b784-4fdb3f9f15d6",
     "title": "Channel Performance Review - October 2040 #192",
+    "url": "https://example.com/reports/channel-performance-review-october-2040-192-d5a8e347",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2040-10-08T18:08:00+05:30",
@@ -13082,6 +13274,7 @@
   {
     "id": "6122cb7d-5d6d-526e-b9d0-2006a266303f",
     "title": "Quarterly Budget Review - November 2040 #193",
+    "url": "https://example.com/reports/quarterly-budget-review-november-2040-193-6122cb7d",
     "type": "finance",
     "status": "published",
     "createdAt": "2040-11-07T08:48:00+05:30",
@@ -13156,6 +13349,7 @@
   {
     "id": "52d7931d-0bc6-532a-a8ed-18275ff54da4",
     "title": "Product Sales Summary - December 2040 #194",
+    "url": "https://example.com/reports/product-sales-summary-december-2040-194-52d7931d",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2040-12-07T18:12:00+05:30",
@@ -13218,6 +13412,7 @@
   {
     "id": "55811874-3f74-5626-9d64-6d97e54be306",
     "title": "Regional Sales Performance - January 2041 #195",
+    "url": "https://example.com/reports/regional-sales-performance-january-2041-195-55811874",
     "type": "sales",
     "status": "draft",
     "createdAt": "2041-01-05T16:24:00+05:30",
@@ -13292,6 +13487,7 @@
   {
     "id": "941c46fe-b009-55ca-a4bc-81cc37e06eb1",
     "title": "Quarterly Budget Review - February 2041 #196",
+    "url": "https://example.com/reports/quarterly-budget-review-february-2041-196-941c46fe",
     "type": "finance",
     "status": "published",
     "createdAt": "2041-02-07T09:16:00+05:30",
@@ -13360,6 +13556,7 @@
   {
     "id": "74514c00-55da-558c-9fdc-307d569635c9",
     "title": "User Activity Report - March 2041 #197",
+    "url": "https://example.com/reports/user-activity-report-march-2041-197-74514c00",
     "type": "product",
     "status": "draft",
     "createdAt": "2041-03-08T12:46:00+05:30",
@@ -13428,6 +13625,7 @@
   {
     "id": "d9d94e3f-bca2-5fb2-b530-df56160f7d2c",
     "title": "Monthly Sales Report - April 2041 #198",
+    "url": "https://example.com/reports/monthly-sales-report-april-2041-198-d9d94e3f",
     "type": "sales",
     "status": "draft",
     "createdAt": "2041-04-09T18:35:00+05:30",
@@ -13490,6 +13688,7 @@
   {
     "id": "dc44bb95-c2ee-5949-9ce7-390a2726bdab",
     "title": "Product Health Review - May 2041 #199",
+    "url": "https://example.com/reports/product-health-review-may-2041-199-dc44bb95",
     "type": "product",
     "status": "under_review",
     "createdAt": "2041-05-09T13:59:00+05:30",
@@ -13552,6 +13751,7 @@
   {
     "id": "c2f96d45-6e67-5715-98a2-5a7c266285ba",
     "title": "Monthly Sales Report - June 2041 #200",
+    "url": "https://example.com/reports/monthly-sales-report-june-2041-200-c2f96d45",
     "type": "sales",
     "status": "published",
     "createdAt": "2041-06-07T17:59:00+05:30",
@@ -13626,6 +13826,7 @@
   {
     "id": "122abea4-c587-5e21-9eba-6ebbf567dac9",
     "title": "Cash Flow Summary - July 2041 #201",
+    "url": "https://example.com/reports/cash-flow-summary-july-2041-201-122abea4",
     "type": "finance",
     "status": "archived",
     "createdAt": "2041-07-04T13:22:00+05:30",
@@ -13700,6 +13901,7 @@
   {
     "id": "d38e03e0-b89e-50c8-9ccd-0da1646709bc",
     "title": "Cash Flow Summary - August 2041 #202",
+    "url": "https://example.com/reports/cash-flow-summary-august-2041-202-d38e03e0",
     "type": "finance",
     "status": "published",
     "createdAt": "2041-08-06T16:57:00+05:30",
@@ -13768,6 +13970,7 @@
   {
     "id": "07f0e086-2690-57c8-bbcf-79d3dbd8f17e",
     "title": "Employee Engagement Review - September 2041 #203",
+    "url": "https://example.com/reports/employee-engagement-review-september-2041-203-07f0e086",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2041-09-06T09:55:00+05:30",
@@ -13836,6 +14039,7 @@
   {
     "id": "90f0c2ad-e37a-569f-97b8-7dcd0b53ee66",
     "title": "Monthly Financial Report - October 2041 #204",
+    "url": "https://example.com/reports/monthly-financial-report-october-2041-204-90f0c2ad",
     "type": "finance",
     "status": "published",
     "createdAt": "2041-10-06T12:49:00+05:30",
@@ -13904,6 +14108,7 @@
   {
     "id": "f0549066-e981-540c-a81b-4827ab0d5677",
     "title": "Product Health Review - October 2041 #205",
+    "url": "https://example.com/reports/product-health-review-october-2041-205-f0549066",
     "type": "product",
     "status": "under_review",
     "createdAt": "2041-11-02T11:18:00+05:30",
@@ -13972,6 +14177,7 @@
   {
     "id": "02ed2033-e4b9-5f4f-95d5-472bb2737429",
     "title": "Monthly HR Report - November 2041 #206",
+    "url": "https://example.com/reports/monthly-hr-report-november-2041-206-02ed2033",
     "type": "hr",
     "status": "draft",
     "createdAt": "2041-12-01T10:01:00+05:30",
@@ -14040,6 +14246,7 @@
   {
     "id": "2b685a7d-3e10-56d9-99b2-79dcd8e6bd0d",
     "title": "Process Efficiency Review - December 2041 #207",
+    "url": "https://example.com/reports/process-efficiency-review-december-2041-207-2b685a7d",
     "type": "operations",
     "status": "draft",
     "createdAt": "2042-01-03T11:14:00+05:30",
@@ -14102,6 +14309,7 @@
   {
     "id": "585530b6-5794-5bc0-93c8-90079b2d6c9b",
     "title": "Monthly HR Report - January 2042 #208",
+    "url": "https://example.com/reports/monthly-hr-report-january-2042-208-585530b6",
     "type": "hr",
     "status": "archived",
     "createdAt": "2042-02-02T09:20:00+05:30",
@@ -14176,6 +14384,7 @@
   {
     "id": "fe2e25d4-4dc7-53a6-88da-b7253ca3b2ff",
     "title": "Process Efficiency Review - February 2042 #209",
+    "url": "https://example.com/reports/process-efficiency-review-february-2042-209-fe2e25d4",
     "type": "operations",
     "status": "draft",
     "createdAt": "2042-03-04T10:19:00+05:30",
@@ -14244,6 +14453,7 @@
   {
     "id": "21c7f125-0e05-5f4e-9f15-4a6388c453bc",
     "title": "Channel Performance Review - March 2042 #210",
+    "url": "https://example.com/reports/channel-performance-review-march-2042-210-21c7f125",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2042-04-03T13:05:00+05:30",
@@ -14318,6 +14528,7 @@
   {
     "id": "65c8686b-84f9-56d2-ab94-93dfb9199ed5",
     "title": "Expense Analysis - April 2042 #211",
+    "url": "https://example.com/reports/expense-analysis-april-2042-211-65c8686b",
     "type": "finance",
     "status": "draft",
     "createdAt": "2042-05-03T10:18:00+05:30",
@@ -14392,6 +14603,7 @@
   {
     "id": "c4dfafc3-a85a-5173-be60-50e8031c519f",
     "title": "Workforce Analytics Summary - May 2042 #212",
+    "url": "https://example.com/reports/workforce-analytics-summary-may-2042-212-c4dfafc3",
     "type": "hr",
     "status": "draft",
     "createdAt": "2042-05-31T16:17:00+05:30",
@@ -14460,6 +14672,7 @@
   {
     "id": "96cedb0a-2e2c-5c7d-ae6f-11a7dc8ca4e4",
     "title": "Campaign Performance Report - June 2042 #213",
+    "url": "https://example.com/reports/campaign-performance-report-june-2042-213-96cedb0a",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2042-07-02T16:57:00+05:30",
@@ -14528,6 +14741,7 @@
   {
     "id": "9eb04c6c-c2dd-55f0-92b3-7e371769c5e9",
     "title": "Regional Sales Performance - July 2042 #214",
+    "url": "https://example.com/reports/regional-sales-performance-july-2042-214-9eb04c6c",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2042-07-31T12:08:00+05:30",
@@ -14602,6 +14816,7 @@
   {
     "id": "f7bb54fb-b4ec-5a8f-aeb7-3baadc79868c",
     "title": "Expense Analysis - August 2042 #215",
+    "url": "https://example.com/reports/expense-analysis-august-2042-215-f7bb54fb",
     "type": "finance",
     "status": "published",
     "createdAt": "2042-08-29T17:46:00+05:30",
@@ -14670,6 +14885,7 @@
   {
     "id": "7a02bc0d-9b84-58b3-9bbb-77e4cee7ac88",
     "title": "Campaign Performance Report - September 2042 #216",
+    "url": "https://example.com/reports/campaign-performance-report-september-2042-216-7a02bc0d",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2042-10-01T18:22:00+05:30",
@@ -14738,6 +14954,7 @@
   {
     "id": "f5c6cc71-f47c-52ba-b6a4-ddd91cb940c0",
     "title": "Regional Sales Performance - October 2042 #217",
+    "url": "https://example.com/reports/regional-sales-performance-october-2042-217-f5c6cc71",
     "type": "sales",
     "status": "published",
     "createdAt": "2042-10-29T11:46:00+05:30",
@@ -14806,6 +15023,7 @@
   {
     "id": "1aca3666-3b06-5f8b-aec5-a151171fe3b2",
     "title": "User Activity Report - November 2042 #218",
+    "url": "https://example.com/reports/user-activity-report-november-2042-218-1aca3666",
     "type": "product",
     "status": "published",
     "createdAt": "2042-11-28T14:44:00+05:30",
@@ -14880,6 +15098,7 @@
   {
     "id": "92771dad-c2d0-5e68-84c1-429576816dc5",
     "title": "Monthly Sales Report - December 2042 #219",
+    "url": "https://example.com/reports/monthly-sales-report-december-2042-219-92771dad",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2042-12-30T12:49:00+05:30",
@@ -14948,6 +15167,7 @@
   {
     "id": "9a3ce073-8fad-5cf8-b39f-3fa2f8b68e1b",
     "title": "Operational KPI Summary - January 2043 #220",
+    "url": "https://example.com/reports/operational-kpi-summary-january-2043-220-9a3ce073",
     "type": "operations",
     "status": "published",
     "createdAt": "2043-01-27T18:19:00+05:30",
@@ -15016,6 +15236,7 @@
   {
     "id": "4a255451-63d1-55aa-8a59-56d12a722a89",
     "title": "Quarterly Budget Review - February 2043 #221",
+    "url": "https://example.com/reports/quarterly-budget-review-february-2043-221-4a255451",
     "type": "finance",
     "status": "draft",
     "createdAt": "2043-02-27T14:04:00+05:30",
@@ -15090,6 +15311,7 @@
   {
     "id": "2456f2e7-6715-5ec3-ba1c-e81f684b7da6",
     "title": "Cash Flow Summary - March 2043 #222",
+    "url": "https://example.com/reports/cash-flow-summary-march-2043-222-2456f2e7",
     "type": "finance",
     "status": "published",
     "createdAt": "2043-03-27T18:03:00+05:30",
@@ -15158,6 +15380,7 @@
   {
     "id": "02adb648-b86c-58a0-a66f-6cf961c3a057",
     "title": "Monthly HR Report - April 2043 #223",
+    "url": "https://example.com/reports/monthly-hr-report-april-2043-223-02adb648",
     "type": "hr",
     "status": "published",
     "createdAt": "2043-04-25T09:17:00+05:30",
@@ -15220,6 +15443,7 @@
   {
     "id": "e0e793c2-e465-5c9e-b981-9a06de923e48",
     "title": "Product Usage Report - May 2043 #224",
+    "url": "https://example.com/reports/product-usage-report-may-2043-224-e0e793c2",
     "type": "product",
     "status": "under_review",
     "createdAt": "2043-05-28T10:13:00+05:30",
@@ -15282,6 +15506,7 @@
   {
     "id": "6b991c8a-ebd5-5477-87ce-5b6be0fb0b08",
     "title": "Quarterly Revenue Review - June 2043 #225",
+    "url": "https://example.com/reports/quarterly-revenue-review-june-2043-225-6b991c8a",
     "type": "sales",
     "status": "published",
     "createdAt": "2043-06-27T18:42:00+05:30",
@@ -15344,6 +15569,7 @@
   {
     "id": "71a6b063-7be2-5acf-8bdb-ed7005995225",
     "title": "Process Efficiency Review - July 2043 #226",
+    "url": "https://example.com/reports/process-efficiency-review-july-2043-226-71a6b063",
     "type": "operations",
     "status": "published",
     "createdAt": "2043-07-24T16:11:00+05:30",
@@ -15406,6 +15632,7 @@
   {
     "id": "f384ef0d-1f39-5d7f-9e0a-6b989271fa7f",
     "title": "Monthly Service Delivery Report - August 2043 #227",
+    "url": "https://example.com/reports/monthly-service-delivery-report-august-2043-227-f384ef0d",
     "type": "operations",
     "status": "published",
     "createdAt": "2043-08-26T17:31:00+05:30",
@@ -15468,6 +15695,7 @@
   {
     "id": "75eec4e3-cd0d-5363-8910-9d17ff29ccf4",
     "title": "Monthly Service Delivery Report - September 2043 #228",
+    "url": "https://example.com/reports/monthly-service-delivery-report-september-2043-228-75eec4e3",
     "type": "operations",
     "status": "published",
     "createdAt": "2043-09-23T13:14:00+05:30",
@@ -15536,6 +15764,7 @@
   {
     "id": "d984caa4-9da8-560b-b734-e621536ecdc7",
     "title": "Recruitment Performance Report - October 2043 #229",
+    "url": "https://example.com/reports/recruitment-performance-report-october-2043-229-d984caa4",
     "type": "hr",
     "status": "published",
     "createdAt": "2043-10-25T08:02:00+05:30",
@@ -15604,6 +15833,7 @@
   {
     "id": "f10b11b9-0e2d-534e-be6f-4b08a0c3b68a",
     "title": "Lead Generation Summary - November 2043 #230",
+    "url": "https://example.com/reports/lead-generation-summary-november-2043-230-f10b11b9",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2043-11-25T17:01:00+05:30",
@@ -15672,6 +15902,7 @@
   {
     "id": "00215864-58bb-5fb5-a70c-49c46c8396a1",
     "title": "Product Health Review - December 2043 #231",
+    "url": "https://example.com/reports/product-health-review-december-2043-231-00215864",
     "type": "product",
     "status": "published",
     "createdAt": "2043-12-21T09:24:00+05:30",
@@ -15740,6 +15971,7 @@
   {
     "id": "394a07a3-5a9e-5141-83b0-37ee98f37377",
     "title": "Quarterly Revenue Review - January 2044 #232",
+    "url": "https://example.com/reports/quarterly-revenue-review-january-2044-232-394a07a3",
     "type": "sales",
     "status": "published",
     "createdAt": "2044-01-23T15:32:00+05:30",
@@ -15814,6 +16046,7 @@
   {
     "id": "1c0daa8a-4165-5853-aa10-46964efa0d16",
     "title": "Recruitment Performance Report - February 2044 #233",
+    "url": "https://example.com/reports/recruitment-performance-report-february-2044-233-1c0daa8a",
     "type": "hr",
     "status": "draft",
     "createdAt": "2044-02-22T18:34:00+05:30",
@@ -15876,6 +16109,7 @@
   {
     "id": "f8f2f037-21a9-5b3e-816e-2a2a81d8c405",
     "title": "Monthly Financial Report - March 2044 #234",
+    "url": "https://example.com/reports/monthly-financial-report-march-2044-234-f8f2f037",
     "type": "finance",
     "status": "published",
     "createdAt": "2044-03-22T11:30:00+05:30",
@@ -15944,6 +16178,7 @@
   {
     "id": "f1631431-9bb7-5a9d-8925-509f8ec275cc",
     "title": "Lead Generation Summary - April 2044 #235",
+    "url": "https://example.com/reports/lead-generation-summary-april-2044-235-f1631431",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2044-04-23T08:42:00+05:30",
@@ -16012,6 +16247,7 @@
   {
     "id": "9536dc99-3c6d-5269-a034-29065f2b672a",
     "title": "Product Usage Report - May 2044 #236",
+    "url": "https://example.com/reports/product-usage-report-may-2044-236-9536dc99",
     "type": "product",
     "status": "published",
     "createdAt": "2044-05-21T09:46:00+05:30",
@@ -16080,6 +16316,7 @@
   {
     "id": "6c196352-3426-5df8-8197-9fc0061f660c",
     "title": "Quarterly Budget Review - June 2044 #237",
+    "url": "https://example.com/reports/quarterly-budget-review-june-2044-237-6c196352",
     "type": "finance",
     "status": "archived",
     "createdAt": "2044-06-22T17:32:00+05:30",
@@ -16142,6 +16379,7 @@
   {
     "id": "38fda293-0033-571d-94e1-557857204049",
     "title": "Cash Flow Summary - July 2044 #238",
+    "url": "https://example.com/reports/cash-flow-summary-july-2044-238-38fda293",
     "type": "finance",
     "status": "draft",
     "createdAt": "2044-07-19T17:38:00+05:30",
@@ -16204,6 +16442,7 @@
   {
     "id": "399e8dcf-1be9-5814-b834-091c6495ee85",
     "title": "Quarterly Budget Review - August 2044 #239",
+    "url": "https://example.com/reports/quarterly-budget-review-august-2044-239-399e8dcf",
     "type": "finance",
     "status": "draft",
     "createdAt": "2044-08-19T16:31:00+05:30",
@@ -16266,6 +16505,7 @@
   {
     "id": "9f89eaca-6674-5fc2-b560-0bd2ba26fb73",
     "title": "Process Efficiency Review - September 2044 #240",
+    "url": "https://example.com/reports/process-efficiency-review-september-2044-240-9f89eaca",
     "type": "operations",
     "status": "published",
     "createdAt": "2044-09-20T15:36:00+05:30",
@@ -16334,6 +16574,7 @@
   {
     "id": "4fe7fdd1-33a4-5e90-8aba-b5fefb9ab6a6",
     "title": "Monthly Marketing Report - October 2044 #241",
+    "url": "https://example.com/reports/monthly-marketing-report-october-2044-241-4fe7fdd1",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2044-10-17T09:38:00+05:30",
@@ -16396,6 +16637,7 @@
   {
     "id": "6b4ef732-6e76-5940-9538-79d63044deb9",
     "title": "Lead Generation Summary - November 2044 #242",
+    "url": "https://example.com/reports/lead-generation-summary-november-2044-242-6b4ef732",
     "type": "marketing",
     "status": "published",
     "createdAt": "2044-11-16T10:32:00+05:30",
@@ -16458,6 +16700,7 @@
   {
     "id": "2c9c22ae-1943-5441-be8d-4fae236b86c4",
     "title": "Monthly Financial Report - December 2044 #243",
+    "url": "https://example.com/reports/monthly-financial-report-december-2044-243-2c9c22ae",
     "type": "finance",
     "status": "draft",
     "createdAt": "2044-12-17T10:13:00+05:30",
@@ -16520,6 +16763,7 @@
   {
     "id": "6022b5ba-0f61-55ae-8848-8472f90ac4d7",
     "title": "Monthly Marketing Report - January 2045 #244",
+    "url": "https://example.com/reports/monthly-marketing-report-january-2045-244-6022b5ba",
     "type": "marketing",
     "status": "published",
     "createdAt": "2045-01-14T17:13:00+05:30",
@@ -16594,6 +16838,7 @@
   {
     "id": "492d2449-e127-5444-955a-54fd3c3d621a",
     "title": "Monthly HR Report - February 2045 #245",
+    "url": "https://example.com/reports/monthly-hr-report-february-2045-245-492d2449",
     "type": "hr",
     "status": "draft",
     "createdAt": "2045-02-17T10:28:00+05:30",
@@ -16668,6 +16913,7 @@
   {
     "id": "6965e353-d919-52bd-93fe-28ff0d25afeb",
     "title": "Campaign Performance Report - March 2045 #246",
+    "url": "https://example.com/reports/campaign-performance-report-march-2045-246-6965e353",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2045-03-19T14:18:00+05:30",
@@ -16736,6 +16982,7 @@
   {
     "id": "be6225a9-d06f-59fc-ba37-dedca651b8f7",
     "title": "Lead Generation Summary - April 2045 #247",
+    "url": "https://example.com/reports/lead-generation-summary-april-2045-247-be6225a9",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2045-04-14T11:53:00+05:30",
@@ -16804,6 +17051,7 @@
   {
     "id": "a2003116-e194-5331-b0ab-bf9d83b72caa",
     "title": "Product Sales Summary - May 2045 #248",
+    "url": "https://example.com/reports/product-sales-summary-may-2045-248-a2003116",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2045-05-17T18:01:00+05:30",
@@ -16866,6 +17114,7 @@
   {
     "id": "18374666-d8bc-5bf5-b002-84185fa4c9c5",
     "title": "Product Sales Summary - June 2045 #249",
+    "url": "https://example.com/reports/product-sales-summary-june-2045-249-18374666",
     "type": "sales",
     "status": "draft",
     "createdAt": "2045-06-13T14:28:00+05:30",
@@ -16934,6 +17183,7 @@
   {
     "id": "17a389c4-6478-547e-b844-ed010a180b11",
     "title": "Operational KPI Summary - July 2045 #250",
+    "url": "https://example.com/reports/operational-kpi-summary-july-2045-250-17a389c4",
     "type": "operations",
     "status": "published",
     "createdAt": "2045-07-15T13:03:00+05:30",
@@ -16996,6 +17246,7 @@
   {
     "id": "34d2d7f0-00c0-5166-9896-a85622478604",
     "title": "Product Usage Report - August 2045 #251",
+    "url": "https://example.com/reports/product-usage-report-august-2045-251-34d2d7f0",
     "type": "product",
     "status": "draft",
     "createdAt": "2045-08-12T12:07:00+05:30",
@@ -17064,6 +17315,7 @@
   {
     "id": "e9e412e6-d4fe-57a1-bfa5-bb208657effe",
     "title": "Monthly HR Report - September 2045 #252",
+    "url": "https://example.com/reports/monthly-hr-report-september-2045-252-e9e412e6",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2045-09-15T12:23:00+05:30",
@@ -17132,6 +17384,7 @@
   {
     "id": "3b7ae1f6-a98c-559a-bf2b-32b6cc0009f8",
     "title": "Product Sales Summary - October 2045 #253",
+    "url": "https://example.com/reports/product-sales-summary-october-2045-253-3b7ae1f6",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2045-10-14T18:34:00+05:30",
@@ -17200,6 +17453,7 @@
   {
     "id": "f0c01c80-1d07-5b55-bc17-c325b5a32aef",
     "title": "Expense Analysis - November 2045 #254",
+    "url": "https://example.com/reports/expense-analysis-november-2045-254-f0c01c80",
     "type": "finance",
     "status": "draft",
     "createdAt": "2045-11-12T14:26:00+05:30",
@@ -17268,6 +17522,7 @@
   {
     "id": "a21d2215-2fbc-5a15-88cf-ac842d38380e",
     "title": "Expense Analysis - December 2045 #255",
+    "url": "https://example.com/reports/expense-analysis-december-2045-255-a21d2215",
     "type": "finance",
     "status": "archived",
     "createdAt": "2045-12-10T12:50:00+05:30",
@@ -17336,6 +17591,7 @@
   {
     "id": "0e8885a5-ee54-5640-8a76-561952836075",
     "title": "Feature Adoption Summary - January 2046 #256",
+    "url": "https://example.com/reports/feature-adoption-summary-january-2046-256-0e8885a5",
     "type": "product",
     "status": "published",
     "createdAt": "2046-01-12T09:15:00+05:30",
@@ -17410,6 +17666,7 @@
   {
     "id": "4bd8e82a-292b-572b-83d9-61193d59fec4",
     "title": "Monthly Marketing Report - February 2046 #257",
+    "url": "https://example.com/reports/monthly-marketing-report-february-2046-257-4bd8e82a",
     "type": "marketing",
     "status": "published",
     "createdAt": "2046-02-12T08:53:00+05:30",
@@ -17484,6 +17741,7 @@
   {
     "id": "ac7fb80f-e1f8-5cfb-8744-5ac18b8bbf4d",
     "title": "Monthly Marketing Report - March 2046 #258",
+    "url": "https://example.com/reports/monthly-marketing-report-march-2046-258-ac7fb80f",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2046-03-12T09:52:00+05:30",
@@ -17552,6 +17810,7 @@
   {
     "id": "d6beedd6-b9c8-58df-b89f-1cca86bf8ef3",
     "title": "Quarterly Budget Review - April 2046 #259",
+    "url": "https://example.com/reports/quarterly-budget-review-april-2046-259-d6beedd6",
     "type": "finance",
     "status": "published",
     "createdAt": "2046-04-13T09:07:00+05:30",
@@ -17614,6 +17873,7 @@
   {
     "id": "b2066272-3c68-5c90-9443-69cc4ad374a7",
     "title": "Monthly Service Delivery Report - May 2046 #260",
+    "url": "https://example.com/reports/monthly-service-delivery-report-may-2046-260-b2066272",
     "type": "operations",
     "status": "archived",
     "createdAt": "2046-05-09T16:41:00+05:30",
@@ -17688,6 +17948,7 @@
   {
     "id": "c1c75f38-339f-5b19-896f-ea8fc3851b94",
     "title": "Product Health Review - June 2046 #261",
+    "url": "https://example.com/reports/product-health-review-june-2046-261-c1c75f38",
     "type": "product",
     "status": "under_review",
     "createdAt": "2046-06-09T14:54:00+05:30",
@@ -17750,6 +18011,7 @@
   {
     "id": "f52e5dcf-c71e-5096-af49-90cac286df01",
     "title": "Cash Flow Summary - July 2046 #262",
+    "url": "https://example.com/reports/cash-flow-summary-july-2046-262-f52e5dcf",
     "type": "finance",
     "status": "draft",
     "createdAt": "2046-07-09T14:45:00+05:30",
@@ -17818,6 +18080,7 @@
   {
     "id": "88f85290-08ed-5ef6-9212-c94a99d5c262",
     "title": "Recruitment Performance Report - August 2046 #263",
+    "url": "https://example.com/reports/recruitment-performance-report-august-2046-263-88f85290",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2046-08-08T16:31:00+05:30",
@@ -17886,6 +18149,7 @@
   {
     "id": "aad15986-a2ed-524d-b577-9e2b9bc62b84",
     "title": "Campaign Performance Report - September 2046 #264",
+    "url": "https://example.com/reports/campaign-performance-report-september-2046-264-aad15986",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2046-09-10T18:40:00+05:30",
@@ -17954,6 +18218,7 @@
   {
     "id": "37257927-eddf-5547-b626-c733f6c94e8a",
     "title": "Expense Analysis - October 2046 #265",
+    "url": "https://example.com/reports/expense-analysis-october-2046-265-37257927",
     "type": "finance",
     "status": "published",
     "createdAt": "2046-10-07T16:52:00+05:30",
@@ -18022,6 +18287,7 @@
   {
     "id": "2ae766fd-9eb2-5d4f-8b1e-330d1a88eb8d",
     "title": "Quarterly Revenue Review - November 2046 #266",
+    "url": "https://example.com/reports/quarterly-revenue-review-november-2046-266-2ae766fd",
     "type": "sales",
     "status": "published",
     "createdAt": "2046-11-08T18:17:00+05:30",
@@ -18096,6 +18362,7 @@
   {
     "id": "18039756-466c-52bb-885b-587461cabb5d",
     "title": "Expense Analysis - December 2046 #267",
+    "url": "https://example.com/reports/expense-analysis-december-2046-267-18039756",
     "type": "finance",
     "status": "published",
     "createdAt": "2046-12-08T12:41:00+05:30",
@@ -18170,6 +18437,7 @@
   {
     "id": "7f852a0a-4bc4-5424-9941-9e95ede5bbbf",
     "title": "Operations Performance Report - January 2047 #268",
+    "url": "https://example.com/reports/operations-performance-report-january-2047-268-7f852a0a",
     "type": "operations",
     "status": "published",
     "createdAt": "2047-01-04T16:21:00+05:30",
@@ -18238,6 +18506,7 @@
   {
     "id": "478fe119-c4aa-5b5b-ba39-9c8366f65d52",
     "title": "Monthly Service Delivery Report - February 2047 #269",
+    "url": "https://example.com/reports/monthly-service-delivery-report-february-2047-269-478fe119",
     "type": "operations",
     "status": "published",
     "createdAt": "2047-02-05T17:05:00+05:30",
@@ -18312,6 +18581,7 @@
   {
     "id": "ba151aa1-b4ce-5d37-bae0-9dd9a5889a27",
     "title": "Monthly Sales Report - March 2047 #270",
+    "url": "https://example.com/reports/monthly-sales-report-march-2047-270-ba151aa1",
     "type": "sales",
     "status": "archived",
     "createdAt": "2047-03-05T08:10:00+05:30",
@@ -18386,6 +18656,7 @@
   {
     "id": "1da6c2aa-e3e0-55b0-a17d-2841c3088fe1",
     "title": "Product Health Review - April 2047 #271",
+    "url": "https://example.com/reports/product-health-review-april-2047-271-1da6c2aa",
     "type": "product",
     "status": "published",
     "createdAt": "2047-04-07T18:54:00+05:30",
@@ -18460,6 +18731,7 @@
   {
     "id": "a780004c-15bd-5380-8f7b-ce2776a00238",
     "title": "Feature Adoption Summary - May 2047 #272",
+    "url": "https://example.com/reports/feature-adoption-summary-may-2047-272-a780004c",
     "type": "product",
     "status": "draft",
     "createdAt": "2047-05-07T14:31:00+05:30",
@@ -18534,6 +18806,7 @@
   {
     "id": "8d592892-9d88-5412-bc32-375070236c49",
     "title": "Cash Flow Summary - June 2047 #273",
+    "url": "https://example.com/reports/cash-flow-summary-june-2047-273-8d592892",
     "type": "finance",
     "status": "published",
     "createdAt": "2047-06-04T12:46:00+05:30",
@@ -18608,6 +18881,7 @@
   {
     "id": "a82bd518-5b6a-5e46-b0cb-1e204109388b",
     "title": "Campaign Performance Report - July 2047 #274",
+    "url": "https://example.com/reports/campaign-performance-report-july-2047-274-a82bd518",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2047-07-04T16:02:00+05:30",
@@ -18670,6 +18944,7 @@
   {
     "id": "4d4cab0b-a173-583d-ae38-e1bca10dcdb4",
     "title": "Employee Engagement Review - August 2047 #275",
+    "url": "https://example.com/reports/employee-engagement-review-august-2047-275-4d4cab0b",
     "type": "hr",
     "status": "published",
     "createdAt": "2047-08-06T09:10:00+05:30",
@@ -18744,6 +19019,7 @@
   {
     "id": "bfffaf98-db2d-59a0-aa53-b4e977069625",
     "title": "Channel Performance Review - August 2047 #276",
+    "url": "https://example.com/reports/channel-performance-review-august-2047-276-bfffaf98",
     "type": "marketing",
     "status": "published",
     "createdAt": "2047-09-02T10:48:00+05:30",
@@ -18818,6 +19094,7 @@
   {
     "id": "691f1f4b-008b-5467-ba17-b0dbbe68c182",
     "title": "Feature Adoption Summary - September 2047 #277",
+    "url": "https://example.com/reports/feature-adoption-summary-september-2047-277-691f1f4b",
     "type": "product",
     "status": "published",
     "createdAt": "2047-10-05T12:26:00+05:30",
@@ -18886,6 +19163,7 @@
   {
     "id": "020797cf-3db6-509a-a0b9-19c8cec00130",
     "title": "Operational KPI Summary - October 2047 #278",
+    "url": "https://example.com/reports/operational-kpi-summary-october-2047-278-020797cf",
     "type": "operations",
     "status": "published",
     "createdAt": "2047-11-01T09:32:00+05:30",
@@ -18960,6 +19238,7 @@
   {
     "id": "acc5f143-76c3-5269-ae7f-787384cc7ced",
     "title": "Feature Adoption Summary - November 2047 #279",
+    "url": "https://example.com/reports/feature-adoption-summary-november-2047-279-acc5f143",
     "type": "product",
     "status": "draft",
     "createdAt": "2047-12-02T12:42:00+05:30",
@@ -19034,6 +19313,7 @@
   {
     "id": "cc3017b8-af6e-5906-9dcf-cb614bfb6f63",
     "title": "Monthly HR Report - December 2047 #280",
+    "url": "https://example.com/reports/monthly-hr-report-december-2047-280-cc3017b8",
     "type": "hr",
     "status": "archived",
     "createdAt": "2048-01-03T15:40:00+05:30",
@@ -19102,6 +19382,7 @@
   {
     "id": "55ad2451-fa36-54a1-9b00-8bd6b814e8f7",
     "title": "Monthly Service Delivery Report - January 2048 #281",
+    "url": "https://example.com/reports/monthly-service-delivery-report-january-2048-281-55ad2451",
     "type": "operations",
     "status": "published",
     "createdAt": "2048-01-31T17:18:00+05:30",
@@ -19164,6 +19445,7 @@
   {
     "id": "72b1332f-827c-56d6-8e26-72281eee79b7",
     "title": "Channel Performance Review - February 2048 #282",
+    "url": "https://example.com/reports/channel-performance-review-february-2048-282-72b1332f",
     "type": "marketing",
     "status": "published",
     "createdAt": "2048-03-02T15:36:00+05:30",
@@ -19232,6 +19514,7 @@
   {
     "id": "0e440da6-5b18-5dcf-babf-8a8f515ba857",
     "title": "Product Usage Report - March 2048 #283",
+    "url": "https://example.com/reports/product-usage-report-march-2048-283-0e440da6",
     "type": "product",
     "status": "archived",
     "createdAt": "2048-03-29T10:45:00+05:30",
@@ -19294,6 +19577,7 @@
   {
     "id": "42cc3098-c339-5754-8a92-0cf6b9e2717f",
     "title": "Quarterly Budget Review - April 2048 #284",
+    "url": "https://example.com/reports/quarterly-budget-review-april-2048-284-42cc3098",
     "type": "finance",
     "status": "published",
     "createdAt": "2048-05-02T17:20:00+05:30",
@@ -19362,6 +19646,7 @@
   {
     "id": "768de432-bc91-59f8-82b9-4828619a6650",
     "title": "Feature Adoption Summary - May 2048 #285",
+    "url": "https://example.com/reports/feature-adoption-summary-may-2048-285-768de432",
     "type": "product",
     "status": "draft",
     "createdAt": "2048-06-01T13:11:00+05:30",
@@ -19424,6 +19709,7 @@
   {
     "id": "7ae24033-5dbb-598f-aef9-c720cafe37bd",
     "title": "Monthly Marketing Report - June 2048 #286",
+    "url": "https://example.com/reports/monthly-marketing-report-june-2048-286-7ae24033",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2048-06-27T15:01:00+05:30",
@@ -19492,6 +19778,7 @@
   {
     "id": "c98cf1ef-d330-5a28-8157-c4c439a2a86d",
     "title": "Monthly Service Delivery Report - July 2048 #287",
+    "url": "https://example.com/reports/monthly-service-delivery-report-july-2048-287-c98cf1ef",
     "type": "operations",
     "status": "archived",
     "createdAt": "2048-07-27T08:59:00+05:30",
@@ -19560,6 +19847,7 @@
   {
     "id": "156c9eb7-7d7d-5fb3-8478-7cb662246c47",
     "title": "Workforce Analytics Summary - August 2048 #288",
+    "url": "https://example.com/reports/workforce-analytics-summary-august-2048-288-156c9eb7",
     "type": "hr",
     "status": "draft",
     "createdAt": "2048-08-28T15:17:00+05:30",
@@ -19622,6 +19910,7 @@
   {
     "id": "4d2e83e7-cdc8-5dee-b6ad-02670de87366",
     "title": "Product Usage Report - September 2048 #289",
+    "url": "https://example.com/reports/product-usage-report-september-2048-289-4d2e83e7",
     "type": "product",
     "status": "under_review",
     "createdAt": "2048-09-28T18:07:00+05:30",
@@ -19690,6 +19979,7 @@
   {
     "id": "c1b2d9af-a165-5eb5-8fa7-05aab6cc9a18",
     "title": "Monthly Marketing Report - October 2048 #290",
+    "url": "https://example.com/reports/monthly-marketing-report-october-2048-290-c1b2d9af",
     "type": "marketing",
     "status": "published",
     "createdAt": "2048-10-28T17:13:00+05:30",
@@ -19752,6 +20042,7 @@
   {
     "id": "00c117b9-3e68-5bee-8b12-83d67c3a49d5",
     "title": "Regional Sales Performance - November 2048 #291",
+    "url": "https://example.com/reports/regional-sales-performance-november-2048-291-00c117b9",
     "type": "sales",
     "status": "published",
     "createdAt": "2048-11-24T14:41:00+05:30",
@@ -19826,6 +20117,7 @@
   {
     "id": "b8c490e3-a096-5461-bcd8-4fee6afb6175",
     "title": "Operations Performance Report - December 2048 #292",
+    "url": "https://example.com/reports/operations-performance-report-december-2048-292-b8c490e3",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2048-12-25T10:21:00+05:30",
@@ -19894,6 +20186,7 @@
   {
     "id": "5e3b3c78-08a8-5617-9bac-fb4549c55263",
     "title": "Product Sales Summary - January 2049 #293",
+    "url": "https://example.com/reports/product-sales-summary-january-2049-293-5e3b3c78",
     "type": "sales",
     "status": "draft",
     "createdAt": "2049-01-23T14:20:00+05:30",
@@ -19968,6 +20261,7 @@
   {
     "id": "27cbfe7f-97e8-533e-8df8-cf6f6c562428",
     "title": "User Activity Report - February 2049 #294",
+    "url": "https://example.com/reports/user-activity-report-february-2049-294-27cbfe7f",
     "type": "product",
     "status": "published",
     "createdAt": "2049-02-26T13:37:00+05:30",
@@ -20030,6 +20324,7 @@
   {
     "id": "82dd3cfd-ef52-5153-b1f3-ce473bb0cebf",
     "title": "Cash Flow Summary - March 2049 #295",
+    "url": "https://example.com/reports/cash-flow-summary-march-2049-295-82dd3cfd",
     "type": "finance",
     "status": "published",
     "createdAt": "2049-03-28T18:48:00+05:30",
@@ -20098,6 +20393,7 @@
   {
     "id": "358a3abd-203f-5bf5-ab6d-773be827f703",
     "title": "Cash Flow Summary - April 2049 #296",
+    "url": "https://example.com/reports/cash-flow-summary-april-2049-296-358a3abd",
     "type": "finance",
     "status": "archived",
     "createdAt": "2049-04-27T13:54:00+05:30",
@@ -20172,6 +20468,7 @@
   {
     "id": "95a1008e-ba3a-59dc-b38b-dc691e6d9cc1",
     "title": "Monthly Sales Report - May 2049 #297",
+    "url": "https://example.com/reports/monthly-sales-report-may-2049-297-95a1008e",
     "type": "sales",
     "status": "published",
     "createdAt": "2049-05-23T13:01:00+05:30",
@@ -20246,6 +20543,7 @@
   {
     "id": "52965185-05c8-5bfe-a4b6-7fb37e707376",
     "title": "Cash Flow Summary - June 2049 #298",
+    "url": "https://example.com/reports/cash-flow-summary-june-2049-298-52965185",
     "type": "finance",
     "status": "published",
     "createdAt": "2049-06-24T11:19:00+05:30",
@@ -20314,6 +20612,7 @@
   {
     "id": "451949d1-0c8f-5fc9-a9de-0dc0efbf89b6",
     "title": "Employee Engagement Review - July 2049 #299",
+    "url": "https://example.com/reports/employee-engagement-review-july-2049-299-451949d1",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2049-07-23T13:15:00+05:30",
@@ -20376,6 +20675,7 @@
   {
     "id": "0029dc72-b437-5889-97e2-a56e40fd69c2",
     "title": "Campaign Performance Report - August 2049 #300",
+    "url": "https://example.com/reports/campaign-performance-report-august-2049-300-0029dc72",
     "type": "marketing",
     "status": "published",
     "createdAt": "2049-08-24T12:37:00+05:30",
@@ -20444,6 +20744,7 @@
   {
     "id": "7ee76dcc-f728-51f5-bb6b-1885611076cc",
     "title": "Monthly Sales Report - September 2049 #301",
+    "url": "https://example.com/reports/monthly-sales-report-september-2049-301-7ee76dcc",
     "type": "sales",
     "status": "published",
     "createdAt": "2049-09-23T15:29:00+05:30",
@@ -20512,6 +20813,7 @@
   {
     "id": "80ec7bcf-6b97-52a8-aeb1-f8018d8fbeaf",
     "title": "Monthly Marketing Report - October 2049 #302",
+    "url": "https://example.com/reports/monthly-marketing-report-october-2049-302-80ec7bcf",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2049-10-22T12:47:00+05:30",
@@ -20586,6 +20888,7 @@
   {
     "id": "cda61033-6800-5c01-b13e-9bbfa1e6d6e1",
     "title": "Quarterly Revenue Review - November 2049 #303",
+    "url": "https://example.com/reports/quarterly-revenue-review-november-2049-303-cda61033",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2049-11-22T14:13:00+05:30",
@@ -20654,6 +20957,7 @@
   {
     "id": "866ef37b-d6c3-53bf-b5de-65c0eb28c9e8",
     "title": "Lead Generation Summary - December 2049 #304",
+    "url": "https://example.com/reports/lead-generation-summary-december-2049-304-866ef37b",
     "type": "marketing",
     "status": "published",
     "createdAt": "2049-12-20T14:04:00+05:30",
@@ -20728,6 +21032,7 @@
   {
     "id": "d9ef0930-518b-589e-a4c9-eca3ffdfc9fc",
     "title": "Operational KPI Summary - January 2050 #305",
+    "url": "https://example.com/reports/operational-kpi-summary-january-2050-305-d9ef0930",
     "type": "operations",
     "status": "published",
     "createdAt": "2050-01-22T08:10:00+05:30",
@@ -20796,6 +21101,7 @@
   {
     "id": "e0048d7a-7bda-5432-8552-a69ceef611c3",
     "title": "Regional Sales Performance - February 2050 #306",
+    "url": "https://example.com/reports/regional-sales-performance-february-2050-306-e0048d7a",
     "type": "sales",
     "status": "archived",
     "createdAt": "2050-02-21T13:58:00+05:30",
@@ -20870,6 +21176,7 @@
   {
     "id": "c7b71fe5-707f-5dbc-936a-b49d0b8264f8",
     "title": "Expense Analysis - March 2050 #307",
+    "url": "https://example.com/reports/expense-analysis-march-2050-307-c7b71fe5",
     "type": "finance",
     "status": "published",
     "createdAt": "2050-03-19T11:58:00+05:30",
@@ -20938,6 +21245,7 @@
   {
     "id": "7098c3f2-ef92-5c50-9ad8-88924f7e50bc",
     "title": "Monthly Sales Report - April 2050 #308",
+    "url": "https://example.com/reports/monthly-sales-report-april-2050-308-7098c3f2",
     "type": "sales",
     "status": "archived",
     "createdAt": "2050-04-19T13:42:00+05:30",
@@ -21012,6 +21320,7 @@
   {
     "id": "cf5b444d-95c0-5d53-af17-12eb4e8f4d57",
     "title": "Campaign Performance Report - May 2050 #309",
+    "url": "https://example.com/reports/campaign-performance-report-may-2050-309-cf5b444d",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2050-05-18T18:34:00+05:30",
@@ -21074,6 +21383,7 @@
   {
     "id": "9912335b-0a17-5b73-911c-432dc1bbfd6f",
     "title": "Expense Analysis - June 2050 #310",
+    "url": "https://example.com/reports/expense-analysis-june-2050-310-9912335b",
     "type": "finance",
     "status": "draft",
     "createdAt": "2050-06-20T08:00:00+05:30",
@@ -21142,6 +21452,7 @@
   {
     "id": "6b50e916-0292-51bd-95f6-d72b236485a9",
     "title": "Campaign Performance Report - July 2050 #311",
+    "url": "https://example.com/reports/campaign-performance-report-july-2050-311-6b50e916",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2050-07-17T14:41:00+05:30",
@@ -21210,6 +21521,7 @@
   {
     "id": "e8cbc497-968a-517d-88a6-e7a3f29c2f04",
     "title": "Quarterly Budget Review - August 2050 #312",
+    "url": "https://example.com/reports/quarterly-budget-review-august-2050-312-e8cbc497",
     "type": "finance",
     "status": "draft",
     "createdAt": "2050-08-16T13:01:00+05:30",
@@ -21284,6 +21596,7 @@
   {
     "id": "7b30832c-6734-503d-9fce-e3477b4e61b0",
     "title": "Employee Engagement Review - September 2050 #313",
+    "url": "https://example.com/reports/employee-engagement-review-september-2050-313-7b30832c",
     "type": "hr",
     "status": "archived",
     "createdAt": "2050-09-16T12:20:00+05:30",
@@ -21358,6 +21671,7 @@
   {
     "id": "f1f57543-abc3-5d9a-8be2-f1802f6d8150",
     "title": "Cash Flow Summary - October 2050 #314",
+    "url": "https://example.com/reports/cash-flow-summary-october-2050-314-f1f57543",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2050-10-16T10:05:00+05:30",
@@ -21420,6 +21734,7 @@
   {
     "id": "adaf9a75-660c-5d30-bc87-6f9bb5b81337",
     "title": "Quarterly Revenue Review - November 2050 #315",
+    "url": "https://example.com/reports/quarterly-revenue-review-november-2050-315-adaf9a75",
     "type": "sales",
     "status": "draft",
     "createdAt": "2050-11-17T10:30:00+05:30",
@@ -21488,6 +21803,7 @@
   {
     "id": "06ad0357-ca92-52ba-977c-07d911d6ecb1",
     "title": "Operations Performance Report - December 2050 #316",
+    "url": "https://example.com/reports/operations-performance-report-december-2050-316-06ad0357",
     "type": "operations",
     "status": "draft",
     "createdAt": "2050-12-15T15:12:00+05:30",
@@ -21550,6 +21866,7 @@
   {
     "id": "20844e34-ddbc-56ac-8687-2ceb7597a159",
     "title": "Cash Flow Summary - January 2051 #317",
+    "url": "https://example.com/reports/cash-flow-summary-january-2051-317-20844e34",
     "type": "finance",
     "status": "published",
     "createdAt": "2051-01-15T13:32:00+05:30",
@@ -21624,6 +21941,7 @@
   {
     "id": "8de8cee5-b63b-57c3-bfa0-189a62861a82",
     "title": "Feature Adoption Summary - February 2051 #318",
+    "url": "https://example.com/reports/feature-adoption-summary-february-2051-318-8de8cee5",
     "type": "product",
     "status": "published",
     "createdAt": "2051-02-16T09:33:00+05:30",
@@ -21686,6 +22004,7 @@
   {
     "id": "fd9476a7-24b0-57ae-a995-ea1783961d32",
     "title": "Quarterly Budget Review - March 2051 #319",
+    "url": "https://example.com/reports/quarterly-budget-review-march-2051-319-fd9476a7",
     "type": "finance",
     "status": "published",
     "createdAt": "2051-03-14T09:49:00+05:30",
@@ -21760,6 +22079,7 @@
   {
     "id": "c9fce738-57f9-5a99-b171-fd87a7a48d68",
     "title": "Feature Adoption Summary - April 2051 #320",
+    "url": "https://example.com/reports/feature-adoption-summary-april-2051-320-c9fce738",
     "type": "product",
     "status": "under_review",
     "createdAt": "2051-04-15T09:24:00+05:30",
@@ -21822,6 +22142,7 @@
   {
     "id": "de15fd00-7d5c-5bdf-9068-193c996e8f2a",
     "title": "Lead Generation Summary - May 2051 #321",
+    "url": "https://example.com/reports/lead-generation-summary-may-2051-321-de15fd00",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2051-05-15T17:27:00+05:30",
@@ -21890,6 +22211,7 @@
   {
     "id": "e6f1dd27-3d9e-5bf2-a4ce-a4d7dd074adc",
     "title": "Feature Adoption Summary - June 2051 #322",
+    "url": "https://example.com/reports/feature-adoption-summary-june-2051-322-e6f1dd27",
     "type": "product",
     "status": "archived",
     "createdAt": "2051-06-13T08:40:00+05:30",
@@ -21958,6 +22280,7 @@
   {
     "id": "a28d7100-932b-542d-b946-d7c3b9c0008f",
     "title": "Quarterly Revenue Review - July 2051 #323",
+    "url": "https://example.com/reports/quarterly-revenue-review-july-2051-323-a28d7100",
     "type": "sales",
     "status": "archived",
     "createdAt": "2051-07-13T15:07:00+05:30",
@@ -22026,6 +22349,7 @@
   {
     "id": "1bea8f8f-42f8-586c-a99f-a25f2221e1d5",
     "title": "Feature Adoption Summary - August 2051 #324",
+    "url": "https://example.com/reports/feature-adoption-summary-august-2051-324-1bea8f8f",
     "type": "product",
     "status": "archived",
     "createdAt": "2051-08-13T11:59:00+05:30",
@@ -22100,6 +22424,7 @@
   {
     "id": "e223ed2d-16b9-53e8-b528-6ff1e173fb3b",
     "title": "Process Efficiency Review - September 2051 #325",
+    "url": "https://example.com/reports/process-efficiency-review-september-2051-325-e223ed2d",
     "type": "operations",
     "status": "published",
     "createdAt": "2051-09-10T17:34:00+05:30",
@@ -22162,6 +22487,7 @@
   {
     "id": "52ec3761-02e7-524c-aa86-763c643eeaf7",
     "title": "Operational KPI Summary - October 2051 #326",
+    "url": "https://example.com/reports/operational-kpi-summary-october-2051-326-52ec3761",
     "type": "operations",
     "status": "archived",
     "createdAt": "2051-10-11T18:54:00+05:30",
@@ -22236,6 +22562,7 @@
   {
     "id": "0cfcb45b-86ca-5b2e-941b-e429c7c8425f",
     "title": "Workforce Analytics Summary - November 2051 #327",
+    "url": "https://example.com/reports/workforce-analytics-summary-november-2051-327-0cfcb45b",
     "type": "hr",
     "status": "draft",
     "createdAt": "2051-11-12T18:30:00+05:30",
@@ -22304,6 +22631,7 @@
   {
     "id": "aa559403-9982-5322-a13d-cc7759f7db9c",
     "title": "Quarterly Budget Review - December 2051 #328",
+    "url": "https://example.com/reports/quarterly-budget-review-december-2051-328-aa559403",
     "type": "finance",
     "status": "draft",
     "createdAt": "2051-12-11T17:06:00+05:30",
@@ -22378,6 +22706,7 @@
   {
     "id": "aad0c143-20a0-5345-8029-f8473e34de4f",
     "title": "User Activity Report - January 2052 #329",
+    "url": "https://example.com/reports/user-activity-report-january-2052-329-aad0c143",
     "type": "product",
     "status": "draft",
     "createdAt": "2052-01-11T18:24:00+05:30",
@@ -22446,6 +22775,7 @@
   {
     "id": "8bad5db6-25cc-5c81-a770-02823d670218",
     "title": "Quarterly Revenue Review - February 2052 #330",
+    "url": "https://example.com/reports/quarterly-revenue-review-february-2052-330-8bad5db6",
     "type": "sales",
     "status": "published",
     "createdAt": "2052-02-11T10:25:00+05:30",
@@ -22520,6 +22850,7 @@
   {
     "id": "b1501025-02d2-56de-b09c-ce3d7729d36f",
     "title": "Feature Adoption Summary - March 2052 #331",
+    "url": "https://example.com/reports/feature-adoption-summary-march-2052-331-b1501025",
     "type": "product",
     "status": "under_review",
     "createdAt": "2052-03-12T12:54:00+05:30",
@@ -22582,6 +22913,7 @@
   {
     "id": "86bcbed7-a2d2-5198-8996-398caba0ce3f",
     "title": "Employee Engagement Review - April 2052 #332",
+    "url": "https://example.com/reports/employee-engagement-review-april-2052-332-86bcbed7",
     "type": "hr",
     "status": "archived",
     "createdAt": "2052-04-07T11:02:00+05:30",
@@ -22644,6 +22976,7 @@
   {
     "id": "bdc17806-b884-5264-a1e4-ab00a35abbde",
     "title": "Lead Generation Summary - May 2052 #333",
+    "url": "https://example.com/reports/lead-generation-summary-may-2052-333-bdc17806",
     "type": "marketing",
     "status": "published",
     "createdAt": "2052-05-11T11:04:00+05:30",
@@ -22718,6 +23051,7 @@
   {
     "id": "76d85c89-a1d9-5e9d-832d-3e1a1dbdf122",
     "title": "Product Sales Summary - June 2052 #334",
+    "url": "https://example.com/reports/product-sales-summary-june-2052-334-76d85c89",
     "type": "sales",
     "status": "published",
     "createdAt": "2052-06-07T14:06:00+05:30",
@@ -22780,6 +23114,7 @@
   {
     "id": "b50663af-fe6c-508e-af23-18a06ae4ce69",
     "title": "Expense Analysis - July 2052 #335",
+    "url": "https://example.com/reports/expense-analysis-july-2052-335-b50663af",
     "type": "finance",
     "status": "published",
     "createdAt": "2052-07-10T10:42:00+05:30",
@@ -22842,6 +23177,7 @@
   {
     "id": "6b061dd5-e334-5435-bac2-f213b5b0a370",
     "title": "Monthly HR Report - August 2052 #336",
+    "url": "https://example.com/reports/monthly-hr-report-august-2052-336-6b061dd5",
     "type": "hr",
     "status": "draft",
     "createdAt": "2052-08-05T12:26:00+05:30",
@@ -22910,6 +23246,7 @@
   {
     "id": "5e742b52-bd19-5813-93da-175f06385c60",
     "title": "Operational KPI Summary - September 2052 #337",
+    "url": "https://example.com/reports/operational-kpi-summary-september-2052-337-5e742b52",
     "type": "operations",
     "status": "draft",
     "createdAt": "2052-09-08T18:38:00+05:30",
@@ -22972,6 +23309,7 @@
   {
     "id": "b18b5d2a-4629-5478-adcb-f7a96381d92e",
     "title": "Product Health Review - October 2052 #338",
+    "url": "https://example.com/reports/product-health-review-october-2052-338-b18b5d2a",
     "type": "product",
     "status": "published",
     "createdAt": "2052-10-06T12:30:00+05:30",
@@ -23040,6 +23378,7 @@
   {
     "id": "659c3c69-5f39-519d-a573-1d5bea5252b0",
     "title": "Product Health Review - November 2052 #339",
+    "url": "https://example.com/reports/product-health-review-november-2052-339-659c3c69",
     "type": "product",
     "status": "published",
     "createdAt": "2052-11-05T08:06:00+05:30",
@@ -23108,6 +23447,7 @@
   {
     "id": "28aa9abc-1d65-5cd9-9eac-1fe1bef54d99",
     "title": "Channel Performance Review - December 2052 #340",
+    "url": "https://example.com/reports/channel-performance-review-december-2052-340-28aa9abc",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2052-12-05T11:07:00+05:30",
@@ -23170,6 +23510,7 @@
   {
     "id": "79787a7e-bcb4-5182-b0d0-c6dec9f8990c",
     "title": "Recruitment Performance Report - January 2053 #341",
+    "url": "https://example.com/reports/recruitment-performance-report-january-2053-341-79787a7e",
     "type": "hr",
     "status": "published",
     "createdAt": "2053-01-02T09:50:00+05:30",
@@ -23232,6 +23573,7 @@
   {
     "id": "3df105ff-7c47-579f-9ea5-0d1524dc0ef1",
     "title": "Monthly HR Report - January 2053 #342",
+    "url": "https://example.com/reports/monthly-hr-report-january-2053-342-3df105ff",
     "type": "hr",
     "status": "published",
     "createdAt": "2053-02-02T12:49:00+05:30",
@@ -23294,6 +23636,7 @@
   {
     "id": "29d229cd-378d-56f1-b414-22677ce6230e",
     "title": "Cash Flow Summary - March 2053 #343",
+    "url": "https://example.com/reports/cash-flow-summary-march-2053-343-29d229cd",
     "type": "finance",
     "status": "published",
     "createdAt": "2053-03-07T11:05:00+05:30",
@@ -23356,6 +23699,7 @@
   {
     "id": "6ab363e7-6385-509d-97d1-b36573cb8cb8",
     "title": "Lead Generation Summary - April 2053 #344",
+    "url": "https://example.com/reports/lead-generation-summary-april-2053-344-6ab363e7",
     "type": "marketing",
     "status": "published",
     "createdAt": "2053-04-02T08:03:00+05:30",
@@ -23430,6 +23774,7 @@
   {
     "id": "d6063ea3-7a6b-515c-ad1f-3f08427249c4",
     "title": "Quarterly Revenue Review - May 2053 #345",
+    "url": "https://example.com/reports/quarterly-revenue-review-may-2053-345-d6063ea3",
     "type": "sales",
     "status": "draft",
     "createdAt": "2053-05-06T09:02:00+05:30",
@@ -23504,6 +23849,7 @@
   {
     "id": "4f1592cf-6289-57b5-87ba-f266735cd9a9",
     "title": "Operational KPI Summary - May 2053 #346",
+    "url": "https://example.com/reports/operational-kpi-summary-may-2053-346-4f1592cf",
     "type": "operations",
     "status": "draft",
     "createdAt": "2053-06-05T12:44:00+05:30",
@@ -23566,6 +23912,7 @@
   {
     "id": "f16e5c86-4c7c-5371-8580-b9880310c1ae",
     "title": "Quarterly Budget Review - June 2053 #347",
+    "url": "https://example.com/reports/quarterly-budget-review-june-2053-347-f16e5c86",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2053-07-05T15:32:00+05:30",
@@ -23640,6 +23987,7 @@
   {
     "id": "84bcbbd3-6d1b-5ba3-96c6-57159cba75c3",
     "title": "Employee Engagement Review - July 2053 #348",
+    "url": "https://example.com/reports/employee-engagement-review-july-2053-348-84bcbbd3",
     "type": "hr",
     "status": "published",
     "createdAt": "2053-07-31T16:16:00+05:30",
@@ -23714,6 +24062,7 @@
   {
     "id": "15702d7d-b38a-5c2b-a2fd-48863cd48ef5",
     "title": "Feature Adoption Summary - August 2053 #349",
+    "url": "https://example.com/reports/feature-adoption-summary-august-2053-349-15702d7d",
     "type": "product",
     "status": "published",
     "createdAt": "2053-09-02T11:46:00+05:30",
@@ -23788,6 +24137,7 @@
   {
     "id": "133bbc18-3769-51de-a0af-00dec34b524b",
     "title": "Monthly Service Delivery Report - September 2053 #350",
+    "url": "https://example.com/reports/monthly-service-delivery-report-september-2053-350-133bbc18",
     "type": "operations",
     "status": "published",
     "createdAt": "2053-09-29T17:06:00+05:30",
@@ -23856,6 +24206,7 @@
   {
     "id": "565d5c94-212d-5cf6-b286-15e43a3b61a5",
     "title": "Channel Performance Review - October 2053 #351",
+    "url": "https://example.com/reports/channel-performance-review-october-2053-351-565d5c94",
     "type": "marketing",
     "status": "published",
     "createdAt": "2053-10-30T08:34:00+05:30",
@@ -23930,6 +24281,7 @@
   {
     "id": "588be1d8-ef55-52c1-b911-e0eb348447b8",
     "title": "Lead Generation Summary - November 2053 #352",
+    "url": "https://example.com/reports/lead-generation-summary-november-2053-352-588be1d8",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2053-11-28T13:59:00+05:30",
@@ -23992,6 +24344,7 @@
   {
     "id": "53f827d1-3dd0-5b59-a53b-6b64241cb3ee",
     "title": "Expense Analysis - December 2053 #353",
+    "url": "https://example.com/reports/expense-analysis-december-2053-353-53f827d1",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2053-12-29T14:28:00+05:30",
@@ -24066,6 +24419,7 @@
   {
     "id": "124544f0-fad8-52ff-870f-df502ed6928e",
     "title": "Expense Analysis - January 2054 #354",
+    "url": "https://example.com/reports/expense-analysis-january-2054-354-124544f0",
     "type": "finance",
     "status": "published",
     "createdAt": "2054-01-31T14:33:00+05:30",
@@ -24140,6 +24494,7 @@
   {
     "id": "c1fb1d17-c259-5118-bf71-a786264be08f",
     "title": "Quarterly Budget Review - February 2054 #355",
+    "url": "https://example.com/reports/quarterly-budget-review-february-2054-355-c1fb1d17",
     "type": "finance",
     "status": "published",
     "createdAt": "2054-03-01T08:44:00+05:30",
@@ -24208,6 +24563,7 @@
   {
     "id": "7f4f099a-6861-5d37-a34f-5af1caa3ac41",
     "title": "Monthly Marketing Report - March 2054 #356",
+    "url": "https://example.com/reports/monthly-marketing-report-march-2054-356-7f4f099a",
     "type": "marketing",
     "status": "published",
     "createdAt": "2054-03-30T15:50:00+05:30",
@@ -24282,6 +24638,7 @@
   {
     "id": "4b7767ee-42c5-5339-a920-045dbc3498c1",
     "title": "Quarterly Budget Review - April 2054 #357",
+    "url": "https://example.com/reports/quarterly-budget-review-april-2054-357-4b7767ee",
     "type": "finance",
     "status": "published",
     "createdAt": "2054-04-28T14:11:00+05:30",
@@ -24356,6 +24713,7 @@
   {
     "id": "7eeeeb2f-f44e-5dee-83d4-1d4b10fa7343",
     "title": "Recruitment Performance Report - May 2054 #358",
+    "url": "https://example.com/reports/recruitment-performance-report-may-2054-358-7eeeeb2f",
     "type": "hr",
     "status": "published",
     "createdAt": "2054-05-28T16:12:00+05:30",
@@ -24430,6 +24788,7 @@
   {
     "id": "a31681a8-ad0f-5293-9a5d-7d6c3548036d",
     "title": "Workforce Analytics Summary - June 2054 #359",
+    "url": "https://example.com/reports/workforce-analytics-summary-june-2054-359-a31681a8",
     "type": "hr",
     "status": "published",
     "createdAt": "2054-06-26T17:50:00+05:30",
@@ -24498,6 +24857,7 @@
   {
     "id": "afb58f72-a529-5d86-9fdd-6426a9479285",
     "title": "Quarterly Revenue Review - July 2054 #360",
+    "url": "https://example.com/reports/quarterly-revenue-review-july-2054-360-afb58f72",
     "type": "sales",
     "status": "published",
     "createdAt": "2054-07-27T17:38:00+05:30",
@@ -24560,6 +24920,7 @@
   {
     "id": "48f2253b-707e-54a3-a1c5-917e3101e20f",
     "title": "Recruitment Performance Report - August 2054 #361",
+    "url": "https://example.com/reports/recruitment-performance-report-august-2054-361-48f2253b",
     "type": "hr",
     "status": "published",
     "createdAt": "2054-08-25T09:11:00+05:30",
@@ -24634,6 +24995,7 @@
   {
     "id": "f13ac450-7a2e-5135-9919-bc0e748079ea",
     "title": "Monthly Sales Report - September 2054 #362",
+    "url": "https://example.com/reports/monthly-sales-report-september-2054-362-f13ac450",
     "type": "sales",
     "status": "published",
     "createdAt": "2054-09-28T08:09:00+05:30",
@@ -24696,6 +25058,7 @@
   {
     "id": "8739c193-8db1-535d-a229-b3259ff77089",
     "title": "Expense Analysis - October 2054 #363",
+    "url": "https://example.com/reports/expense-analysis-october-2054-363-8739c193",
     "type": "finance",
     "status": "published",
     "createdAt": "2054-10-24T13:21:00+05:30",
@@ -24770,6 +25133,7 @@
   {
     "id": "1a29d871-1d16-569e-bc45-b4ec7cbc5497",
     "title": "Process Efficiency Review - November 2054 #364",
+    "url": "https://example.com/reports/process-efficiency-review-november-2054-364-1a29d871",
     "type": "operations",
     "status": "published",
     "createdAt": "2054-11-24T09:09:00+05:30",
@@ -24832,6 +25196,7 @@
   {
     "id": "fb760771-5782-5989-b144-c42c40c3b922",
     "title": "Operational KPI Summary - December 2054 #365",
+    "url": "https://example.com/reports/operational-kpi-summary-december-2054-365-fb760771",
     "type": "operations",
     "status": "published",
     "createdAt": "2054-12-26T13:58:00+05:30",
@@ -24906,6 +25271,7 @@
   {
     "id": "23163ccc-2d99-5dab-b274-187ad0f6ceb2",
     "title": "Operational KPI Summary - January 2055 #366",
+    "url": "https://example.com/reports/operational-kpi-summary-january-2055-366-23163ccc",
     "type": "operations",
     "status": "published",
     "createdAt": "2055-01-23T11:26:00+05:30",
@@ -24980,6 +25346,7 @@
   {
     "id": "29bafca4-9011-53df-838c-d5a92a7f424d",
     "title": "Product Sales Summary - February 2055 #367",
+    "url": "https://example.com/reports/product-sales-summary-february-2055-367-29bafca4",
     "type": "sales",
     "status": "published",
     "createdAt": "2055-02-24T13:11:00+05:30",
@@ -25054,6 +25421,7 @@
   {
     "id": "21a0b131-e4c0-5371-ad09-26e38c8c7d77",
     "title": "Recruitment Performance Report - March 2055 #368",
+    "url": "https://example.com/reports/recruitment-performance-report-march-2055-368-21a0b131",
     "type": "hr",
     "status": "published",
     "createdAt": "2055-03-26T11:14:00+05:30",
@@ -25122,6 +25490,7 @@
   {
     "id": "2f4d77dc-b57e-5693-b1f7-d54a1d1a9d22",
     "title": "Expense Analysis - April 2055 #369",
+    "url": "https://example.com/reports/expense-analysis-april-2055-369-2f4d77dc",
     "type": "finance",
     "status": "archived",
     "createdAt": "2055-04-22T08:01:00+05:30",
@@ -25184,6 +25553,7 @@
   {
     "id": "201d3e77-7853-599e-a736-dd0410c55cc8",
     "title": "Monthly Financial Report - May 2055 #370",
+    "url": "https://example.com/reports/monthly-financial-report-may-2055-370-201d3e77",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2055-05-22T10:32:00+05:30",
@@ -25246,6 +25616,7 @@
   {
     "id": "bf164d97-b89f-5bd0-a485-c10cd7050b84",
     "title": "Product Health Review - June 2055 #371",
+    "url": "https://example.com/reports/product-health-review-june-2055-371-bf164d97",
     "type": "product",
     "status": "published",
     "createdAt": "2055-06-23T10:15:00+05:30",
@@ -25320,6 +25691,7 @@
   {
     "id": "6be774af-b73c-5106-b920-cc886aada6a1",
     "title": "Monthly Financial Report - July 2055 #372",
+    "url": "https://example.com/reports/monthly-financial-report-july-2055-372-6be774af",
     "type": "finance",
     "status": "published",
     "createdAt": "2055-07-24T08:26:00+05:30",
@@ -25382,6 +25754,7 @@
   {
     "id": "7cb1dbe3-4cc1-506e-913f-62fb72b70155",
     "title": "Monthly HR Report - August 2055 #373",
+    "url": "https://example.com/reports/monthly-hr-report-august-2055-373-7cb1dbe3",
     "type": "hr",
     "status": "archived",
     "createdAt": "2055-08-24T12:59:00+05:30",
@@ -25444,6 +25817,7 @@
   {
     "id": "bf1f0d68-7a64-5683-b052-9595514e73bc",
     "title": "Expense Analysis - September 2055 #374",
+    "url": "https://example.com/reports/expense-analysis-september-2055-374-bf1f0d68",
     "type": "finance",
     "status": "draft",
     "createdAt": "2055-09-23T18:18:00+05:30",
@@ -25512,6 +25886,7 @@
   {
     "id": "7ba7e1a3-1383-52b2-a7b1-c799aac9a95b",
     "title": "Product Sales Summary - October 2055 #375",
+    "url": "https://example.com/reports/product-sales-summary-october-2055-375-7ba7e1a3",
     "type": "sales",
     "status": "published",
     "createdAt": "2055-10-20T17:22:00+05:30",
@@ -25580,6 +25955,7 @@
   {
     "id": "31013e6b-851f-52be-8f93-2b0b189a7ef3",
     "title": "Product Usage Report - November 2055 #376",
+    "url": "https://example.com/reports/product-usage-report-november-2055-376-31013e6b",
     "type": "product",
     "status": "under_review",
     "createdAt": "2055-11-19T13:07:00+05:30",
@@ -25642,6 +26018,7 @@
   {
     "id": "88848a00-43be-5568-966f-c47d9b326d5b",
     "title": "Operations Performance Report - December 2055 #377",
+    "url": "https://example.com/reports/operations-performance-report-december-2055-377-88848a00",
     "type": "operations",
     "status": "draft",
     "createdAt": "2055-12-20T11:12:00+05:30",
@@ -25704,6 +26081,7 @@
   {
     "id": "5ab4f7e5-d2f0-571c-ad9b-a37a7641c1c3",
     "title": "Employee Engagement Review - January 2056 #378",
+    "url": "https://example.com/reports/employee-engagement-review-january-2056-378-5ab4f7e5",
     "type": "hr",
     "status": "archived",
     "createdAt": "2056-01-17T09:30:00+05:30",
@@ -25766,6 +26144,7 @@
   {
     "id": "620bfa3a-8d15-545f-a075-bb19cf916a98",
     "title": "Quarterly Revenue Review - February 2056 #379",
+    "url": "https://example.com/reports/quarterly-revenue-review-february-2056-379-620bfa3a",
     "type": "sales",
     "status": "published",
     "createdAt": "2056-02-16T10:06:00+05:30",
@@ -25834,6 +26213,7 @@
   {
     "id": "b3fcc496-2909-5f09-ae27-c72df96c799d",
     "title": "Monthly Marketing Report - March 2056 #380",
+    "url": "https://example.com/reports/monthly-marketing-report-march-2056-380-b3fcc496",
     "type": "marketing",
     "status": "published",
     "createdAt": "2056-03-21T15:07:00+05:30",
@@ -25896,6 +26276,7 @@
   {
     "id": "95350276-5930-5c38-9bdf-9ca194bb22e8",
     "title": "Monthly HR Report - April 2056 #381",
+    "url": "https://example.com/reports/monthly-hr-report-april-2056-381-95350276",
     "type": "hr",
     "status": "published",
     "createdAt": "2056-04-16T09:31:00+05:30",
@@ -25958,6 +26339,7 @@
   {
     "id": "cda92ff3-0f21-557f-8e89-b97c23e0fb90",
     "title": "Monthly HR Report - May 2056 #382",
+    "url": "https://example.com/reports/monthly-hr-report-may-2056-382-cda92ff3",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2056-05-17T09:17:00+05:30",
@@ -26026,6 +26408,7 @@
   {
     "id": "7d1b34d3-9796-5273-979d-825f3f51a979",
     "title": "Quarterly Budget Review - June 2056 #383",
+    "url": "https://example.com/reports/quarterly-budget-review-june-2056-383-7d1b34d3",
     "type": "finance",
     "status": "published",
     "createdAt": "2056-06-19T13:03:00+05:30",
@@ -26094,6 +26477,7 @@
   {
     "id": "dfadf715-45a6-5d64-b030-aa32e4b34f71",
     "title": "Employee Engagement Review - July 2056 #384",
+    "url": "https://example.com/reports/employee-engagement-review-july-2056-384-dfadf715",
     "type": "hr",
     "status": "archived",
     "createdAt": "2056-07-15T16:06:00+05:30",
@@ -26162,6 +26546,7 @@
   {
     "id": "7d118712-a5bf-502b-96ec-f69ff3b69f8c",
     "title": "Feature Adoption Summary - August 2056 #385",
+    "url": "https://example.com/reports/feature-adoption-summary-august-2056-385-7d118712",
     "type": "product",
     "status": "draft",
     "createdAt": "2056-08-15T13:57:00+05:30",
@@ -26230,6 +26615,7 @@
   {
     "id": "323f67fd-91b2-58e7-83ee-a637fd3dbf25",
     "title": "Product Usage Report - September 2056 #386",
+    "url": "https://example.com/reports/product-usage-report-september-2056-386-323f67fd",
     "type": "product",
     "status": "published",
     "createdAt": "2056-09-17T16:10:00+05:30",
@@ -26292,6 +26678,7 @@
   {
     "id": "a467a4d4-13ef-5587-88ba-52f5918fd2f0",
     "title": "Workforce Analytics Summary - October 2056 #387",
+    "url": "https://example.com/reports/workforce-analytics-summary-october-2056-387-a467a4d4",
     "type": "hr",
     "status": "published",
     "createdAt": "2056-10-15T18:33:00+05:30",
@@ -26366,6 +26753,7 @@
   {
     "id": "96ad3ce1-0b1a-5b0d-bb4e-19dd6e23526a",
     "title": "Process Efficiency Review - November 2056 #388",
+    "url": "https://example.com/reports/process-efficiency-review-november-2056-388-96ad3ce1",
     "type": "operations",
     "status": "published",
     "createdAt": "2056-11-13T08:37:00+05:30",
@@ -26440,6 +26828,7 @@
   {
     "id": "6e7e8112-8321-579a-90f1-4c1d5e9a23d2",
     "title": "Recruitment Performance Report - December 2056 #389",
+    "url": "https://example.com/reports/recruitment-performance-report-december-2056-389-6e7e8112",
     "type": "hr",
     "status": "published",
     "createdAt": "2056-12-15T12:00:00+05:30",
@@ -26508,6 +26897,7 @@
   {
     "id": "328914d5-0f9d-5c91-9ffb-24aad76473ca",
     "title": "User Activity Report - January 2057 #390",
+    "url": "https://example.com/reports/user-activity-report-january-2057-390-328914d5",
     "type": "product",
     "status": "under_review",
     "createdAt": "2057-01-14T09:57:00+05:30",
@@ -26576,6 +26966,7 @@
   {
     "id": "eee6e842-a66b-5adb-8cda-cc7941edd1c6",
     "title": "Quarterly Budget Review - February 2057 #391",
+    "url": "https://example.com/reports/quarterly-budget-review-february-2057-391-eee6e842",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2057-02-14T18:45:00+05:30",
@@ -26644,6 +27035,7 @@
   {
     "id": "0aae4bce-9fb5-552f-8857-a70492a64a6d",
     "title": "Monthly Service Delivery Report - March 2057 #392",
+    "url": "https://example.com/reports/monthly-service-delivery-report-march-2057-392-0aae4bce",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2057-03-16T15:53:00+05:30",
@@ -26706,6 +27098,7 @@
   {
     "id": "2c66b8f0-81f0-5a83-b193-3f21824b375f",
     "title": "Product Health Review - April 2057 #393",
+    "url": "https://example.com/reports/product-health-review-april-2057-393-2c66b8f0",
     "type": "product",
     "status": "draft",
     "createdAt": "2057-04-13T08:51:00+05:30",
@@ -26774,6 +27167,7 @@
   {
     "id": "dce99046-507d-51ae-9997-ce94a54bf32b",
     "title": "Lead Generation Summary - May 2057 #394",
+    "url": "https://example.com/reports/lead-generation-summary-may-2057-394-dce99046",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2057-05-14T10:40:00+05:30",
@@ -26836,6 +27230,7 @@
   {
     "id": "60631b9d-1f3d-5f24-ab34-b93419b92159",
     "title": "Quarterly Revenue Review - June 2057 #395",
+    "url": "https://example.com/reports/quarterly-revenue-review-june-2057-395-60631b9d",
     "type": "sales",
     "status": "published",
     "createdAt": "2057-06-13T10:01:00+05:30",
@@ -26904,6 +27299,7 @@
   {
     "id": "39414949-ee1e-5fdf-8d93-5b96da4ad47d",
     "title": "Quarterly Budget Review - July 2057 #396",
+    "url": "https://example.com/reports/quarterly-budget-review-july-2057-396-39414949",
     "type": "finance",
     "status": "archived",
     "createdAt": "2057-07-14T09:11:00+05:30",
@@ -26978,6 +27374,7 @@
   {
     "id": "affc1b3c-9fd6-5674-a1d4-e674f6a63296",
     "title": "Operational KPI Summary - August 2057 #397",
+    "url": "https://example.com/reports/operational-kpi-summary-august-2057-397-affc1b3c",
     "type": "operations",
     "status": "published",
     "createdAt": "2057-08-09T10:14:00+05:30",
@@ -27040,6 +27437,7 @@
   {
     "id": "2c077301-75c9-5e9a-ae87-a88daefda007",
     "title": "Product Health Review - September 2057 #398",
+    "url": "https://example.com/reports/product-health-review-september-2057-398-2c077301",
     "type": "product",
     "status": "published",
     "createdAt": "2057-09-10T17:40:00+05:30",
@@ -27102,6 +27500,7 @@
   {
     "id": "8c7ac7d9-b243-592a-9f4d-7c1dcfe00e6a",
     "title": "Cash Flow Summary - October 2057 #399",
+    "url": "https://example.com/reports/cash-flow-summary-october-2057-399-8c7ac7d9",
     "type": "finance",
     "status": "published",
     "createdAt": "2057-10-08T11:02:00+05:30",
@@ -27164,6 +27563,7 @@
   {
     "id": "55a5dfff-01b1-5239-89fd-27bef3e52f30",
     "title": "Product Health Review - November 2057 #400",
+    "url": "https://example.com/reports/product-health-review-november-2057-400-55a5dfff",
     "type": "product",
     "status": "draft",
     "createdAt": "2057-11-11T09:08:00+05:30",
@@ -27238,6 +27638,7 @@
   {
     "id": "215af957-c01e-527a-b706-78fcfb67f4b1",
     "title": "Campaign Performance Report - December 2057 #401",
+    "url": "https://example.com/reports/campaign-performance-report-december-2057-401-215af957",
     "type": "marketing",
     "status": "published",
     "createdAt": "2057-12-09T14:16:00+05:30",
@@ -27300,6 +27701,7 @@
   {
     "id": "f4bb51b1-01b6-58ea-8e3b-c6843ad21f53",
     "title": "Workforce Analytics Summary - January 2058 #402",
+    "url": "https://example.com/reports/workforce-analytics-summary-january-2058-402-f4bb51b1",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2058-01-07T12:46:00+05:30",
@@ -27362,6 +27764,7 @@
   {
     "id": "d606b856-6bbb-59e3-95e3-ccf2757c227e",
     "title": "Monthly Sales Report - February 2058 #403",
+    "url": "https://example.com/reports/monthly-sales-report-february-2058-403-d606b856",
     "type": "sales",
     "status": "archived",
     "createdAt": "2058-02-06T14:44:00+05:30",
@@ -27430,6 +27833,7 @@
   {
     "id": "0f04114e-176a-5612-9209-ae1b8bde7432",
     "title": "Cash Flow Summary - March 2058 #404",
+    "url": "https://example.com/reports/cash-flow-summary-march-2058-404-0f04114e",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2058-03-09T08:20:00+05:30",
@@ -27498,6 +27902,7 @@
   {
     "id": "82f86dab-0c48-5143-9bb4-ea8f753f2d60",
     "title": "Channel Performance Review - April 2058 #405",
+    "url": "https://example.com/reports/channel-performance-review-april-2058-405-82f86dab",
     "type": "marketing",
     "status": "published",
     "createdAt": "2058-04-08T14:45:00+05:30",
@@ -27572,6 +27977,7 @@
   {
     "id": "c06a2ec4-4bf9-5c9e-97fc-621defd7866c",
     "title": "Monthly Marketing Report - May 2058 #406",
+    "url": "https://example.com/reports/monthly-marketing-report-may-2058-406-c06a2ec4",
     "type": "marketing",
     "status": "published",
     "createdAt": "2058-05-08T17:24:00+05:30",
@@ -27640,6 +28046,7 @@
   {
     "id": "ce070e0b-0361-5983-90c9-e1d2406776dc",
     "title": "Product Health Review - June 2058 #407",
+    "url": "https://example.com/reports/product-health-review-june-2058-407-ce070e0b",
     "type": "product",
     "status": "published",
     "createdAt": "2058-06-09T14:46:00+05:30",
@@ -27714,6 +28121,7 @@
   {
     "id": "b3189521-a41c-554e-b49d-91b5b5b35270",
     "title": "Regional Sales Performance - July 2058 #408",
+    "url": "https://example.com/reports/regional-sales-performance-july-2058-408-b3189521",
     "type": "sales",
     "status": "published",
     "createdAt": "2058-07-07T10:28:00+05:30",
@@ -27782,6 +28190,7 @@
   {
     "id": "e0cae352-13dd-525f-8a65-f3696f3548a4",
     "title": "Cash Flow Summary - August 2058 #409",
+    "url": "https://example.com/reports/cash-flow-summary-august-2058-409-e0cae352",
     "type": "finance",
     "status": "under_review",
     "createdAt": "2058-08-08T18:03:00+05:30",
@@ -27844,6 +28253,7 @@
   {
     "id": "b420f1fe-bc7f-5064-aa5a-49c23e16f52e",
     "title": "Product Sales Summary - September 2058 #410",
+    "url": "https://example.com/reports/product-sales-summary-september-2058-410-b420f1fe",
     "type": "sales",
     "status": "published",
     "createdAt": "2058-09-07T09:15:00+05:30",
@@ -27906,6 +28316,7 @@
   {
     "id": "ec52b507-a126-5bf0-94fd-53cceb2e29e5",
     "title": "Channel Performance Review - October 2058 #411",
+    "url": "https://example.com/reports/channel-performance-review-october-2058-411-ec52b507",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2058-10-03T17:13:00+05:30",
@@ -27974,6 +28385,7 @@
   {
     "id": "1e21d903-1368-5220-9334-b946cb38c4be",
     "title": "Employee Engagement Review - November 2058 #412",
+    "url": "https://example.com/reports/employee-engagement-review-november-2058-412-1e21d903",
     "type": "hr",
     "status": "draft",
     "createdAt": "2058-11-04T11:51:00+05:30",
@@ -28042,6 +28454,7 @@
   {
     "id": "c7da3dc9-b192-5608-9d8a-2fad409a3e36",
     "title": "Operations Performance Report - December 2058 #413",
+    "url": "https://example.com/reports/operations-performance-report-december-2058-413-c7da3dc9",
     "type": "operations",
     "status": "draft",
     "createdAt": "2058-12-04T13:20:00+05:30",
@@ -28104,6 +28517,7 @@
   {
     "id": "7a250483-73e2-56b0-ba29-4fb810190a15",
     "title": "Product Sales Summary - December 2058 #414",
+    "url": "https://example.com/reports/product-sales-summary-december-2058-414-7a250483",
     "type": "sales",
     "status": "archived",
     "createdAt": "2059-01-02T09:08:00+05:30",
@@ -28178,6 +28592,7 @@
   {
     "id": "5916c135-d28e-525a-a36b-692269c3d3c3",
     "title": "Product Health Review - January 2059 #415",
+    "url": "https://example.com/reports/product-health-review-january-2059-415-5916c135",
     "type": "product",
     "status": "published",
     "createdAt": "2059-02-04T16:05:00+05:30",
@@ -28240,6 +28655,7 @@
   {
     "id": "e00745ca-1b6c-56f8-8987-02f1dd4f495c",
     "title": "Monthly Marketing Report - March 2059 #416",
+    "url": "https://example.com/reports/monthly-marketing-report-march-2059-416-e00745ca",
     "type": "marketing",
     "status": "published",
     "createdAt": "2059-03-02T11:27:00+05:30",
@@ -28314,6 +28730,7 @@
   {
     "id": "1c8477e0-8f21-5d11-b90d-1c75dc9b8f6f",
     "title": "Monthly Sales Report - March 2059 #417",
+    "url": "https://example.com/reports/monthly-sales-report-march-2059-417-1c8477e0",
     "type": "sales",
     "status": "published",
     "createdAt": "2059-04-03T17:27:00+05:30",
@@ -28388,6 +28805,7 @@
   {
     "id": "f890f26c-ec50-5214-b80a-25053bba7b93",
     "title": "User Activity Report - April 2059 #418",
+    "url": "https://example.com/reports/user-activity-report-april-2059-418-f890f26c",
     "type": "product",
     "status": "published",
     "createdAt": "2059-05-01T14:06:00+05:30",
@@ -28462,6 +28880,7 @@
   {
     "id": "c834e4a5-a732-5462-87bc-f605c4e4ef2a",
     "title": "Process Efficiency Review - May 2059 #419",
+    "url": "https://example.com/reports/process-efficiency-review-may-2059-419-c834e4a5",
     "type": "operations",
     "status": "published",
     "createdAt": "2059-06-04T11:40:00+05:30",
@@ -28530,6 +28949,7 @@
   {
     "id": "61c0e08c-15b6-5936-9ffd-e7a4ad05f777",
     "title": "Channel Performance Review - June 2059 #420",
+    "url": "https://example.com/reports/channel-performance-review-june-2059-420-61c0e08c",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2059-07-03T10:49:00+05:30",
@@ -28598,6 +29018,7 @@
   {
     "id": "f81df81e-a7b3-5ad0-ac98-50ffb0a0f172",
     "title": "Product Health Review - July 2059 #421",
+    "url": "https://example.com/reports/product-health-review-july-2059-421-f81df81e",
     "type": "product",
     "status": "under_review",
     "createdAt": "2059-07-30T12:28:00+05:30",
@@ -28666,6 +29087,7 @@
   {
     "id": "2791b37b-3b6d-5979-943b-a4117787f341",
     "title": "Lead Generation Summary - August 2059 #422",
+    "url": "https://example.com/reports/lead-generation-summary-august-2059-422-2791b37b",
     "type": "marketing",
     "status": "published",
     "createdAt": "2059-09-02T14:55:00+05:30",
@@ -28740,6 +29162,7 @@
   {
     "id": "ab90ceaf-f05d-5ee6-8a02-0b013e7a4ee9",
     "title": "Product Health Review - September 2059 #423",
+    "url": "https://example.com/reports/product-health-review-september-2059-423-ab90ceaf",
     "type": "product",
     "status": "draft",
     "createdAt": "2059-10-01T10:52:00+05:30",
@@ -28814,6 +29237,7 @@
   {
     "id": "15a806b9-2039-5507-b50a-7385df5c5bf5",
     "title": "Workforce Analytics Summary - October 2059 #424",
+    "url": "https://example.com/reports/workforce-analytics-summary-october-2059-424-15a806b9",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2059-10-30T14:05:00+05:30",
@@ -28876,6 +29300,7 @@
   {
     "id": "beb5323e-6e80-589f-ad41-6041e92d2500",
     "title": "Monthly Marketing Report - November 2059 #425",
+    "url": "https://example.com/reports/monthly-marketing-report-november-2059-425-beb5323e",
     "type": "marketing",
     "status": "published",
     "createdAt": "2059-11-29T13:09:00+05:30",
@@ -28950,6 +29375,7 @@
   {
     "id": "8f81ba1e-6de0-5d7d-b84f-64a9a91888b8",
     "title": "Feature Adoption Summary - December 2059 #426",
+    "url": "https://example.com/reports/feature-adoption-summary-december-2059-426-8f81ba1e",
     "type": "product",
     "status": "archived",
     "createdAt": "2059-12-31T15:20:00+05:30",
@@ -29024,6 +29450,7 @@
   {
     "id": "bf354dbd-e30a-5d71-9e71-3e56c3251f37",
     "title": "Process Efficiency Review - January 2060 #427",
+    "url": "https://example.com/reports/process-efficiency-review-january-2060-427-bf354dbd",
     "type": "operations",
     "status": "draft",
     "createdAt": "2060-01-26T14:18:00+05:30",
@@ -29098,6 +29525,7 @@
   {
     "id": "e35f3092-1604-543d-bfb1-ec6445592435",
     "title": "Quarterly Revenue Review - February 2060 #428",
+    "url": "https://example.com/reports/quarterly-revenue-review-february-2060-428-e35f3092",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2060-02-26T09:34:00+05:30",
@@ -29166,6 +29594,7 @@
   {
     "id": "ab3e8275-756a-5a37-b0cf-d61a20f1f9c8",
     "title": "Feature Adoption Summary - March 2060 #429",
+    "url": "https://example.com/reports/feature-adoption-summary-march-2060-429-ab3e8275",
     "type": "product",
     "status": "published",
     "createdAt": "2060-03-30T10:06:00+05:30",
@@ -29240,6 +29669,7 @@
   {
     "id": "e3a67e44-a2fb-586d-b8e7-9e9a27255850",
     "title": "Monthly Service Delivery Report - April 2060 #430",
+    "url": "https://example.com/reports/monthly-service-delivery-report-april-2060-430-e3a67e44",
     "type": "operations",
     "status": "draft",
     "createdAt": "2060-04-25T08:08:00+05:30",
@@ -29314,6 +29744,7 @@
   {
     "id": "e61c725b-815c-5186-9377-d679165b55cd",
     "title": "Quarterly Revenue Review - May 2060 #431",
+    "url": "https://example.com/reports/quarterly-revenue-review-may-2060-431-e61c725b",
     "type": "sales",
     "status": "published",
     "createdAt": "2060-05-26T08:55:00+05:30",
@@ -29382,6 +29813,7 @@
   {
     "id": "d39c803a-30a8-5670-bf17-5af30683a908",
     "title": "Workforce Analytics Summary - June 2060 #432",
+    "url": "https://example.com/reports/workforce-analytics-summary-june-2060-432-d39c803a",
     "type": "hr",
     "status": "archived",
     "createdAt": "2060-06-26T18:30:00+05:30",
@@ -29450,6 +29882,7 @@
   {
     "id": "3649c2b0-9aa3-59c3-b6dd-a0350a964730",
     "title": "Regional Sales Performance - July 2060 #433",
+    "url": "https://example.com/reports/regional-sales-performance-july-2060-433-3649c2b0",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2060-07-24T13:06:00+05:30",
@@ -29524,6 +29957,7 @@
   {
     "id": "49c530f0-9c99-5592-a065-846c0fef42f5",
     "title": "Monthly Service Delivery Report - August 2060 #434",
+    "url": "https://example.com/reports/monthly-service-delivery-report-august-2060-434-49c530f0",
     "type": "operations",
     "status": "published",
     "createdAt": "2060-08-27T11:44:00+05:30",
@@ -29598,6 +30032,7 @@
   {
     "id": "a006520a-b485-55a4-bb62-12565baa2d96",
     "title": "User Activity Report - September 2060 #435",
+    "url": "https://example.com/reports/user-activity-report-september-2060-435-a006520a",
     "type": "product",
     "status": "published",
     "createdAt": "2060-09-23T10:19:00+05:30",
@@ -29660,6 +30095,7 @@
   {
     "id": "5bcf5c55-7a52-5327-b445-52a179e8efb9",
     "title": "Lead Generation Summary - October 2060 #436",
+    "url": "https://example.com/reports/lead-generation-summary-october-2060-436-5bcf5c55",
     "type": "marketing",
     "status": "published",
     "createdAt": "2060-10-23T08:53:00+05:30",
@@ -29734,6 +30170,7 @@
   {
     "id": "26b1adc3-defa-5907-8d86-001c771416d5",
     "title": "Operational KPI Summary - November 2060 #437",
+    "url": "https://example.com/reports/operational-kpi-summary-november-2060-437-26b1adc3",
     "type": "operations",
     "status": "published",
     "createdAt": "2060-11-25T14:42:00+05:30",
@@ -29808,6 +30245,7 @@
   {
     "id": "c677c5c9-230d-53af-8e90-3cc5f6eca725",
     "title": "Operations Performance Report - December 2060 #438",
+    "url": "https://example.com/reports/operations-performance-report-december-2060-438-c677c5c9",
     "type": "operations",
     "status": "published",
     "createdAt": "2060-12-21T11:48:00+05:30",
@@ -29882,6 +30320,7 @@
   {
     "id": "b830eb95-bd93-5a62-98c5-ff08c3a1b55b",
     "title": "Cash Flow Summary - January 2061 #439",
+    "url": "https://example.com/reports/cash-flow-summary-january-2061-439-b830eb95",
     "type": "finance",
     "status": "published",
     "createdAt": "2061-01-21T11:56:00+05:30",
@@ -29944,6 +30383,7 @@
   {
     "id": "973a2e1e-b84f-5a78-8206-945923122c65",
     "title": "Feature Adoption Summary - February 2061 #440",
+    "url": "https://example.com/reports/feature-adoption-summary-february-2061-440-973a2e1e",
     "type": "product",
     "status": "under_review",
     "createdAt": "2061-02-20T09:24:00+05:30",
@@ -30006,6 +30446,7 @@
   {
     "id": "486f9022-0784-594f-ab13-d2b2ddf54a4f",
     "title": "Campaign Performance Report - March 2061 #441",
+    "url": "https://example.com/reports/campaign-performance-report-march-2061-441-486f9022",
     "type": "marketing",
     "status": "published",
     "createdAt": "2061-03-21T18:14:00+05:30",
@@ -30068,6 +30509,7 @@
   {
     "id": "cf70cd95-319c-59af-a70c-e8d10f15d8a3",
     "title": "User Activity Report - April 2061 #442",
+    "url": "https://example.com/reports/user-activity-report-april-2061-442-cf70cd95",
     "type": "product",
     "status": "archived",
     "createdAt": "2061-04-20T13:43:00+05:30",
@@ -30142,6 +30584,7 @@
   {
     "id": "880dd0d6-ac6b-567b-b49a-72a177af9835",
     "title": "Process Efficiency Review - May 2061 #443",
+    "url": "https://example.com/reports/process-efficiency-review-may-2061-443-880dd0d6",
     "type": "operations",
     "status": "published",
     "createdAt": "2061-05-21T08:21:00+05:30",
@@ -30216,6 +30659,7 @@
   {
     "id": "d797e77d-123f-5d4b-afdf-1cb439e6c19c",
     "title": "Lead Generation Summary - June 2061 #444",
+    "url": "https://example.com/reports/lead-generation-summary-june-2061-444-d797e77d",
     "type": "marketing",
     "status": "published",
     "createdAt": "2061-06-21T08:34:00+05:30",
@@ -30290,6 +30734,7 @@
   {
     "id": "cbcdba4c-8f42-59ec-b4e8-7da6f16058c6",
     "title": "Product Usage Report - July 2061 #445",
+    "url": "https://example.com/reports/product-usage-report-july-2061-445-cbcdba4c",
     "type": "product",
     "status": "published",
     "createdAt": "2061-07-21T14:25:00+05:30",
@@ -30352,6 +30797,7 @@
   {
     "id": "82d2f3ff-2af5-53d6-aaf1-31a93be8c12c",
     "title": "Product Usage Report - August 2061 #446",
+    "url": "https://example.com/reports/product-usage-report-august-2061-446-82d2f3ff",
     "type": "product",
     "status": "under_review",
     "createdAt": "2061-08-22T18:02:00+05:30",
@@ -30426,6 +30872,7 @@
   {
     "id": "b7fd07b0-a3a0-55d1-97a5-780ab80a5ebb",
     "title": "Feature Adoption Summary - September 2061 #447",
+    "url": "https://example.com/reports/feature-adoption-summary-september-2061-447-b7fd07b0",
     "type": "product",
     "status": "archived",
     "createdAt": "2061-09-20T16:00:00+05:30",
@@ -30494,6 +30941,7 @@
   {
     "id": "61e6f500-5b96-5996-85a9-077694a01b59",
     "title": "Operations Performance Report - October 2061 #448",
+    "url": "https://example.com/reports/operations-performance-report-october-2061-448-61e6f500",
     "type": "operations",
     "status": "published",
     "createdAt": "2061-10-18T17:37:00+05:30",
@@ -30556,6 +31004,7 @@
   {
     "id": "cdf182cc-0878-5927-a16c-03fb63ce71a8",
     "title": "Employee Engagement Review - November 2061 #449",
+    "url": "https://example.com/reports/employee-engagement-review-november-2061-449-cdf182cc",
     "type": "hr",
     "status": "published",
     "createdAt": "2061-11-17T14:35:00+05:30",
@@ -30624,6 +31073,7 @@
   {
     "id": "b41307ea-0065-5389-9fbf-e305fb5fd328",
     "title": "Campaign Performance Report - December 2061 #450",
+    "url": "https://example.com/reports/campaign-performance-report-december-2061-450-b41307ea",
     "type": "marketing",
     "status": "published",
     "createdAt": "2061-12-19T18:11:00+05:30",
@@ -30698,6 +31148,7 @@
   {
     "id": "4791ecf2-3ed8-5a7d-bbe5-5d5e205a77fc",
     "title": "Quarterly Budget Review - January 2062 #451",
+    "url": "https://example.com/reports/quarterly-budget-review-january-2062-451-4791ecf2",
     "type": "finance",
     "status": "published",
     "createdAt": "2062-01-17T11:11:00+05:30",
@@ -30766,6 +31217,7 @@
   {
     "id": "2932df00-f53c-5755-9381-28983f6fb15e",
     "title": "Monthly Sales Report - February 2062 #452",
+    "url": "https://example.com/reports/monthly-sales-report-february-2062-452-2932df00",
     "type": "sales",
     "status": "published",
     "createdAt": "2062-02-17T09:50:00+05:30",
@@ -30834,6 +31286,7 @@
   {
     "id": "4f50f4e6-e050-5014-9b7f-85187c6ea342",
     "title": "Monthly Service Delivery Report - March 2062 #453",
+    "url": "https://example.com/reports/monthly-service-delivery-report-march-2062-453-4f50f4e6",
     "type": "operations",
     "status": "published",
     "createdAt": "2062-03-17T15:13:00+05:30",
@@ -30902,6 +31355,7 @@
   {
     "id": "133c6073-9599-5a15-af0b-98d5ce75523a",
     "title": "Recruitment Performance Report - April 2062 #454",
+    "url": "https://example.com/reports/recruitment-performance-report-april-2062-454-133c6073",
     "type": "hr",
     "status": "archived",
     "createdAt": "2062-04-17T10:36:00+05:30",
@@ -30976,6 +31430,7 @@
   {
     "id": "aeab0bc4-de6c-557d-8fe7-f68864318e34",
     "title": "Channel Performance Review - May 2062 #455",
+    "url": "https://example.com/reports/channel-performance-review-may-2062-455-aeab0bc4",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2062-05-19T13:24:00+05:30",
@@ -31044,6 +31499,7 @@
   {
     "id": "596e878a-76c7-5150-aaee-aaa311299eff",
     "title": "Product Usage Report - June 2062 #456",
+    "url": "https://example.com/reports/product-usage-report-june-2062-456-596e878a",
     "type": "product",
     "status": "under_review",
     "createdAt": "2062-06-14T13:32:00+05:30",
@@ -31106,6 +31562,7 @@
   {
     "id": "e690bf62-4dae-52aa-acdc-2515ba55823e",
     "title": "Expense Analysis - July 2062 #457",
+    "url": "https://example.com/reports/expense-analysis-july-2062-457-e690bf62",
     "type": "finance",
     "status": "published",
     "createdAt": "2062-07-18T12:03:00+05:30",
@@ -31168,6 +31625,7 @@
   {
     "id": "feb953c5-ca76-5fd6-9e86-b2efa5a1e9ee",
     "title": "Recruitment Performance Report - August 2062 #458",
+    "url": "https://example.com/reports/recruitment-performance-report-august-2062-458-feb953c5",
     "type": "hr",
     "status": "under_review",
     "createdAt": "2062-08-15T17:00:00+05:30",
@@ -31242,6 +31700,7 @@
   {
     "id": "462468a9-22d0-5061-be3f-b725735617a8",
     "title": "Monthly HR Report - September 2062 #459",
+    "url": "https://example.com/reports/monthly-hr-report-september-2062-459-462468a9",
     "type": "hr",
     "status": "published",
     "createdAt": "2062-09-12T10:31:00+05:30",
@@ -31304,6 +31763,7 @@
   {
     "id": "814b374d-3231-5fb2-bef2-fa8c85acac84",
     "title": "Lead Generation Summary - October 2062 #460",
+    "url": "https://example.com/reports/lead-generation-summary-october-2062-460-814b374d",
     "type": "marketing",
     "status": "published",
     "createdAt": "2062-10-14T17:13:00+05:30",
@@ -31378,6 +31838,7 @@
   {
     "id": "ec185a77-be72-5cd9-ac06-e070bfb8802e",
     "title": "Lead Generation Summary - November 2062 #461",
+    "url": "https://example.com/reports/lead-generation-summary-november-2062-461-ec185a77",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2062-11-13T14:36:00+05:30",
@@ -31446,6 +31907,7 @@
   {
     "id": "b73219e6-6557-5527-8ef5-6f059cb19f99",
     "title": "Product Usage Report - December 2062 #462",
+    "url": "https://example.com/reports/product-usage-report-december-2062-462-b73219e6",
     "type": "product",
     "status": "published",
     "createdAt": "2062-12-15T16:28:00+05:30",
@@ -31514,6 +31976,7 @@
   {
     "id": "4be44caa-c55e-5bf3-b19e-9cc25a9c8c5a",
     "title": "Lead Generation Summary - January 2063 #463",
+    "url": "https://example.com/reports/lead-generation-summary-january-2063-463-4be44caa",
     "type": "marketing",
     "status": "published",
     "createdAt": "2063-01-10T15:08:00+05:30",
@@ -31588,6 +32051,7 @@
   {
     "id": "16f8186f-5562-5a34-923e-fea6be85a2e6",
     "title": "Process Efficiency Review - February 2063 #464",
+    "url": "https://example.com/reports/process-efficiency-review-february-2063-464-16f8186f",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2063-02-11T13:12:00+05:30",
@@ -31662,6 +32126,7 @@
   {
     "id": "a23741f9-61b5-5eb8-9037-9c6910c89782",
     "title": "Monthly Sales Report - March 2063 #465",
+    "url": "https://example.com/reports/monthly-sales-report-march-2063-465-a23741f9",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2063-03-15T09:36:00+05:30",
@@ -31730,6 +32195,7 @@
   {
     "id": "bfd7878e-3142-5085-8e60-26bdd9e7f73b",
     "title": "Monthly Marketing Report - April 2063 #466",
+    "url": "https://example.com/reports/monthly-marketing-report-april-2063-466-bfd7878e",
     "type": "marketing",
     "status": "archived",
     "createdAt": "2063-04-12T11:37:00+05:30",
@@ -31804,6 +32270,7 @@
   {
     "id": "c07f27f9-7f8b-564b-8010-9b1b7954b2bf",
     "title": "Operational KPI Summary - May 2063 #467",
+    "url": "https://example.com/reports/operational-kpi-summary-may-2063-467-c07f27f9",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2063-05-11T13:01:00+05:30",
@@ -31866,6 +32333,7 @@
   {
     "id": "1becf6a5-4c87-5b89-9ae1-004901e74bc3",
     "title": "Recruitment Performance Report - June 2063 #468",
+    "url": "https://example.com/reports/recruitment-performance-report-june-2063-468-1becf6a5",
     "type": "hr",
     "status": "published",
     "createdAt": "2063-06-10T09:31:00+05:30",
@@ -31940,6 +32408,7 @@
   {
     "id": "7f53ed65-5417-52b3-afc8-d6d242e3d3bb",
     "title": "Feature Adoption Summary - July 2063 #469",
+    "url": "https://example.com/reports/feature-adoption-summary-july-2063-469-7f53ed65",
     "type": "product",
     "status": "published",
     "createdAt": "2063-07-12T08:17:00+05:30",
@@ -32014,6 +32483,7 @@
   {
     "id": "3c22ebff-1d72-520f-9b39-d8a7ab0d3d9a",
     "title": "Cash Flow Summary - August 2063 #470",
+    "url": "https://example.com/reports/cash-flow-summary-august-2063-470-3c22ebff",
     "type": "finance",
     "status": "published",
     "createdAt": "2063-08-09T12:25:00+05:30",
@@ -32088,6 +32558,7 @@
   {
     "id": "75529e4b-ff61-5ef1-9455-d0d4c840f4f2",
     "title": "Operations Performance Report - September 2063 #471",
+    "url": "https://example.com/reports/operations-performance-report-september-2063-471-75529e4b",
     "type": "operations",
     "status": "archived",
     "createdAt": "2063-09-11T15:08:00+05:30",
@@ -32162,6 +32633,7 @@
   {
     "id": "ad4be567-1053-5e7e-a246-cac8c46c6cf1",
     "title": "Regional Sales Performance - October 2063 #472",
+    "url": "https://example.com/reports/regional-sales-performance-october-2063-472-ad4be567",
     "type": "sales",
     "status": "archived",
     "createdAt": "2063-10-09T10:46:00+05:30",
@@ -32236,6 +32708,7 @@
   {
     "id": "a7f1dcda-b819-51a2-bf04-e2e5a9aa443b",
     "title": "Lead Generation Summary - November 2063 #473",
+    "url": "https://example.com/reports/lead-generation-summary-november-2063-473-a7f1dcda",
     "type": "marketing",
     "status": "published",
     "createdAt": "2063-11-09T13:12:00+05:30",
@@ -32310,6 +32783,7 @@
   {
     "id": "1f68ad3b-9bf1-502e-a240-c922b564b332",
     "title": "Quarterly Budget Review - December 2063 #474",
+    "url": "https://example.com/reports/quarterly-budget-review-december-2063-474-1f68ad3b",
     "type": "finance",
     "status": "archived",
     "createdAt": "2063-12-09T09:07:00+05:30",
@@ -32384,6 +32858,7 @@
   {
     "id": "6aa699cc-ae5f-568b-be75-5861b4c7c27a",
     "title": "Recruitment Performance Report - January 2064 #475",
+    "url": "https://example.com/reports/recruitment-performance-report-january-2064-475-6aa699cc",
     "type": "hr",
     "status": "draft",
     "createdAt": "2064-01-09T11:44:00+05:30",
@@ -32458,6 +32933,7 @@
   {
     "id": "4b76af57-bf61-5aaf-879f-31eb0c3b1cd5",
     "title": "Quarterly Budget Review - February 2064 #476",
+    "url": "https://example.com/reports/quarterly-budget-review-february-2064-476-4b76af57",
     "type": "finance",
     "status": "published",
     "createdAt": "2064-02-04T12:45:00+05:30",
@@ -32532,6 +33008,7 @@
   {
     "id": "61a526e2-3ccd-5102-a8be-1f886f67a1e3",
     "title": "Process Efficiency Review - March 2064 #477",
+    "url": "https://example.com/reports/process-efficiency-review-march-2064-477-61a526e2",
     "type": "operations",
     "status": "published",
     "createdAt": "2064-03-06T15:09:00+05:30",
@@ -32606,6 +33083,7 @@
   {
     "id": "84782bfc-0191-5502-a373-988d72e842fe",
     "title": "Product Health Review - April 2064 #478",
+    "url": "https://example.com/reports/product-health-review-april-2064-478-84782bfc",
     "type": "product",
     "status": "draft",
     "createdAt": "2064-04-05T16:06:00+05:30",
@@ -32668,6 +33146,7 @@
   {
     "id": "9af92b47-1bbd-54e6-9222-ff848b5c7ad5",
     "title": "Monthly Sales Report - May 2064 #479",
+    "url": "https://example.com/reports/monthly-sales-report-may-2064-479-9af92b47",
     "type": "sales",
     "status": "published",
     "createdAt": "2064-05-08T15:14:00+05:30",
@@ -32742,6 +33221,7 @@
   {
     "id": "e8d9f391-3353-5f49-8015-5295752775fb",
     "title": "Product Sales Summary - June 2064 #480",
+    "url": "https://example.com/reports/product-sales-summary-june-2064-480-e8d9f391",
     "type": "sales",
     "status": "published",
     "createdAt": "2064-06-03T11:36:00+05:30",
@@ -32804,6 +33284,7 @@
   {
     "id": "823948f0-2a99-5a8c-97b3-3564ea074b8a",
     "title": "Expense Analysis - July 2064 #481",
+    "url": "https://example.com/reports/expense-analysis-july-2064-481-823948f0",
     "type": "finance",
     "status": "published",
     "createdAt": "2064-07-05T10:54:00+05:30",
@@ -32872,6 +33353,7 @@
   {
     "id": "2770fe84-0fb4-5cd2-91d1-08351799fb86",
     "title": "Expense Analysis - August 2064 #482",
+    "url": "https://example.com/reports/expense-analysis-august-2064-482-2770fe84",
     "type": "finance",
     "status": "published",
     "createdAt": "2064-08-02T11:37:00+05:30",
@@ -32940,6 +33422,7 @@
   {
     "id": "b88f0329-82e2-5170-bd05-c8384995e0b1",
     "title": "Monthly HR Report - August 2064 #483",
+    "url": "https://example.com/reports/monthly-hr-report-august-2064-483-b88f0329",
     "type": "hr",
     "status": "published",
     "createdAt": "2064-09-02T15:52:00+05:30",
@@ -33002,6 +33485,7 @@
   {
     "id": "dbf792ee-f2a3-5e81-b23c-64932afa8832",
     "title": "Operations Performance Report - September 2064 #484",
+    "url": "https://example.com/reports/operations-performance-report-september-2064-484-dbf792ee",
     "type": "operations",
     "status": "under_review",
     "createdAt": "2064-10-04T10:54:00+05:30",
@@ -33076,6 +33560,7 @@
   {
     "id": "9b64e107-7c93-513f-baa6-5fe73f8dbb7e",
     "title": "Monthly Financial Report - October 2064 #485",
+    "url": "https://example.com/reports/monthly-financial-report-october-2064-485-9b64e107",
     "type": "finance",
     "status": "archived",
     "createdAt": "2064-11-03T12:36:00+05:30",
@@ -33138,6 +33623,7 @@
   {
     "id": "e74f77cd-7210-5f65-b4bb-8f2190aa6b09",
     "title": "Lead Generation Summary - November 2064 #486",
+    "url": "https://example.com/reports/lead-generation-summary-november-2064-486-e74f77cd",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2064-12-03T10:25:00+05:30",
@@ -33200,6 +33686,7 @@
   {
     "id": "6d8fde32-ec82-56f7-9c2c-586b211b8123",
     "title": "Workforce Analytics Summary - December 2064 #487",
+    "url": "https://example.com/reports/workforce-analytics-summary-december-2064-487-6d8fde32",
     "type": "hr",
     "status": "published",
     "createdAt": "2064-12-31T11:38:00+05:30",
@@ -33262,6 +33749,7 @@
   {
     "id": "b5ed26c1-2d46-501a-bb37-a291463549fa",
     "title": "Quarterly Budget Review - January 2065 #488",
+    "url": "https://example.com/reports/quarterly-budget-review-january-2065-488-b5ed26c1",
     "type": "finance",
     "status": "published",
     "createdAt": "2065-02-01T09:11:00+05:30",
@@ -33330,6 +33818,7 @@
   {
     "id": "6b55fd1e-bb05-5725-bcef-98d0a3d079e1",
     "title": "Lead Generation Summary - February 2065 #489",
+    "url": "https://example.com/reports/lead-generation-summary-february-2065-489-6b55fd1e",
     "type": "marketing",
     "status": "published",
     "createdAt": "2065-02-28T10:12:00+05:30",
@@ -33404,6 +33893,7 @@
   {
     "id": "8dcf5283-1b13-502d-bfab-e1ad22939be4",
     "title": "Workforce Analytics Summary - March 2065 #490",
+    "url": "https://example.com/reports/workforce-analytics-summary-march-2065-490-8dcf5283",
     "type": "hr",
     "status": "published",
     "createdAt": "2065-04-02T11:38:00+05:30",
@@ -33466,6 +33956,7 @@
   {
     "id": "a4a1cf6a-ee83-5f86-a7b9-fa34e75cd8e4",
     "title": "Lead Generation Summary - April 2065 #491",
+    "url": "https://example.com/reports/lead-generation-summary-april-2065-491-a4a1cf6a",
     "type": "marketing",
     "status": "draft",
     "createdAt": "2065-05-03T09:54:00+05:30",
@@ -33540,6 +34031,7 @@
   {
     "id": "8e06fdf1-671c-5105-92d8-a58f569b7705",
     "title": "Quarterly Budget Review - May 2065 #492",
+    "url": "https://example.com/reports/quarterly-budget-review-may-2065-492-8e06fdf1",
     "type": "finance",
     "status": "published",
     "createdAt": "2065-06-02T17:34:00+05:30",
@@ -33602,6 +34094,7 @@
   {
     "id": "3d0b0ea0-5ada-54f1-b1c2-9c1a4f897ae7",
     "title": "Monthly Marketing Report - June 2065 #493",
+    "url": "https://example.com/reports/monthly-marketing-report-june-2065-493-3d0b0ea0",
     "type": "marketing",
     "status": "under_review",
     "createdAt": "2065-07-01T11:36:00+05:30",
@@ -33676,6 +34169,7 @@
   {
     "id": "5cbd3b79-ed22-5400-aae2-87dcbf49a828",
     "title": "Workforce Analytics Summary - July 2065 #494",
+    "url": "https://example.com/reports/workforce-analytics-summary-july-2065-494-5cbd3b79",
     "type": "hr",
     "status": "archived",
     "createdAt": "2065-07-30T14:44:00+05:30",
@@ -33738,6 +34232,7 @@
   {
     "id": "254d0aff-1d80-565f-a13d-9c6fceffa8af",
     "title": "Quarterly Budget Review - August 2065 #495",
+    "url": "https://example.com/reports/quarterly-budget-review-august-2065-495-254d0aff",
     "type": "finance",
     "status": "published",
     "createdAt": "2065-08-28T16:20:00+05:30",
@@ -33800,6 +34295,7 @@
   {
     "id": "bcc827c8-889d-517e-adad-06e0455ff3ea",
     "title": "Regional Sales Performance - September 2065 #496",
+    "url": "https://example.com/reports/regional-sales-performance-september-2065-496-bcc827c8",
     "type": "sales",
     "status": "published",
     "createdAt": "2065-09-29T10:05:00+05:30",
@@ -33874,6 +34370,7 @@
   {
     "id": "416e7732-315d-5deb-ab23-5d87cef4ef31",
     "title": "Operations Performance Report - October 2065 #497",
+    "url": "https://example.com/reports/operations-performance-report-october-2065-497-416e7732",
     "type": "operations",
     "status": "archived",
     "createdAt": "2065-10-30T09:14:00+05:30",
@@ -33936,6 +34433,7 @@
   {
     "id": "2e4e7da9-af5a-5067-a498-a200f6c3de6a",
     "title": "Product Sales Summary - November 2065 #498",
+    "url": "https://example.com/reports/product-sales-summary-november-2065-498-2e4e7da9",
     "type": "sales",
     "status": "under_review",
     "createdAt": "2065-11-27T08:09:00+05:30",
@@ -33998,6 +34496,7 @@
   {
     "id": "4c04b534-4f4d-557f-953b-b56431a30d24",
     "title": "Monthly Service Delivery Report - December 2065 #499",
+    "url": "https://example.com/reports/monthly-service-delivery-report-december-2065-499-4c04b534",
     "type": "operations",
     "status": "draft",
     "createdAt": "2065-12-29T12:22:00+05:30",
@@ -34072,6 +34571,7 @@
   {
     "id": "239f28bb-f3fb-5deb-b4d1-77915127acff",
     "title": "Process Efficiency Review - January 2066 #500",
+    "url": "https://example.com/reports/process-efficiency-review-january-2066-500-239f28bb",
     "type": "operations",
     "status": "published",
     "createdAt": "2066-01-27T15:24:00+05:30",
@@ -34140,6 +34640,7 @@
   {
     "id": "a1b2c3d4-0001-5e6f-7a8b-9c0d1e2f3a01",
     "title": "Artificial Intelligence in Healthcare Adoption Report - November 2026 #101",
+    "url": "https://example.com/reports/artificial-intelligence-in-healthcare-adoption-report-november-2026-101-a1b2c3d4",
     "type": "research",
     "status": "published",
     "createdAt": "2026-11-30T11:14:00+05:30",
@@ -34202,6 +34703,7 @@
   {
     "id": "a1b2c3d4-0002-5e6f-7a8b-9c0d1e2f3a02",
     "title": "Climate Change and Renewable Energy Investment Report - November 2026 #102",
+    "url": "https://example.com/reports/climate-change-and-renewable-energy-investment-report-november-2026-102-a1b2c3d4",
     "type": "sustainability",
     "status": "published",
     "createdAt": "2026-11-30T11:14:00+05:30",
